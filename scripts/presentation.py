@@ -10,7 +10,7 @@ from board_icons import ASSET_DIR
 
 GROUPS = ("Open Source", "Models", "Apps")
 HOME_KEYS = {"Open Source": "repos", "Models": "usage", "Apps": "usage"}
-PERIOD_TITLES = {"daily": "Daily", "weekly": "Weekly", "monthly": "Monthly"}
+PERIOD_TITLES = {"daily": "Daily", "weekly": "Weekly", "monthly": "Monthly", "yearly": "Yearly"}
 STANDING_TITLES = {"projects": "Open-source project rankings", "models": "AI model rankings", "apps": "AI app rankings"}
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December")
@@ -98,13 +98,14 @@ def column(name, link):
     return NAME_LABELS.get(name, "Name")
 
 
-def meta_line(window, link):
+def meta_line(window, link, source_label="Full ranking on AI Rank ↗"):
     parts = [f"Data: {window}"] if window else []
-    parts.append(f"[Full ranking on AI Rank ↗]({link})")
+    parts.append(f"[{source_label}]({link})")
     return f"<sub>{' · '.join(parts)}</sub>"
 
 
-def render_board(title, link, rows, name, metric, limit, detail=None, window=None, icon=None):
+def render_board(title, link, rows, name, metric, limit, detail=None, window=None, icon=None,
+                 source_label="Full ranking on AI Rank ↗"):
     rows = (rows or [])[:limit]
     described = any(description(row) for row in rows)
     lines = [f"| # | {column(name, link)} | {cell(metric[0])} |", "| ---: | :--- | ---: |"]
@@ -126,7 +127,7 @@ def render_board(title, link, rows, name, metric, limit, detail=None, window=Non
         lines.append(f"| {len(seen)} | {mark}{entry} | {figure(value, metric[1])} |")
     if not seen:
         return ""
-    return f"### {cell(title)}\n\n{meta_line(cell(window) if window else None, link)}\n\n" + "\n".join(lines) + "\n"
+    return f"### {cell(title)}\n\n{meta_line(cell(window) if window else None, link, source_label)}\n\n" + "\n".join(lines) + "\n"
 
 
 def tidy(body):
@@ -163,13 +164,19 @@ def footer(site_link, usage, about=None):
     return ["---", "", f"<sub>{' · '.join(parts)}</sub>"]
 
 
-def render_edition(identifier, period, sections, site_link):
-    nav = [f"[{group}](#{anchor(group)})" for group in GROUPS]
-    nav += [f"[All {period} editions](../README.md)", f"[airanks.app ↗]({site_link})"]
+def render_edition(identifier, period, sections, site_link, notes=()):
+    yearly = period == "yearly"
+    prefix = "../" if yearly else "../../"
+    groups = [group for group in GROUPS if not yearly or any(g == group for g, _ in sections)]
+    nav = [f"[{group}](#{anchor(group)})" for group in groups]
+    index = "README.md" if yearly else "../README.md"
+    nav += [f"[All {period} editions]({index})", f"[airanks.app ↗]({site_link})"]
     lines = [f"# AI Rank {PERIOD_TITLES.get(period, period.title())} · {identifier}", "",
              f"<sub>{' · '.join(nav)}</sub>", ""]
+    for note in notes:
+        lines.extend([note, ""])
     usage = False
-    for group in GROUPS:
+    for group in groups:
         lines.extend([f"## {group}", ""])
         items = sorted(((key, body) for (section, key), body in sections.items() if section == group),
                        key=lambda item: rank(SECTION_ORDER[group], item[0]))
@@ -178,8 +185,8 @@ def render_edition(identifier, period, sections, site_link):
             continue
         usage = usage or group != "Open Source"
         for key, body in items:
-            lines.extend(block(group, key, body, "../../"))
-    lines.extend(footer(site_link, usage, "../../docs/methodology.md"))
+            lines.extend(block(group, key, body, prefix))
+    lines.extend(footer(site_link, usage, f"{prefix}docs/methodology.md"))
     return "\n".join(lines) + "\n"
 
 
@@ -496,6 +503,11 @@ def short(period, title):
 def render_index(period, paths):
     lines = [f"# AI Rank {PERIOD_TITLES.get(period, period.title())}", "",
              "<sub>[AI Rank home](../README.md)</sub>", ""]
+    if period == "yearly":
+        lines.extend(["The yearly edition is published on January 1 for the preceding calendar year. "
+                      "Each edition states the dates covered by its source snapshots.", ""])
+        lines.extend(f"- [{cell(title)}]({target})" for title, target in paths)
+        return "\n".join(lines).rstrip() + "\n"
     if paths:
         lines.extend([f"**Latest edition:** [{cell(paths[0][0])}]({paths[0][1]})", ""])
     years = {}

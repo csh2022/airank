@@ -100,6 +100,7 @@ Apps with the most token usage on OpenRouter.
 - **Daily** · [Latest: 2026-12-06](daily/2026/2026-12-06.md) · [All daily editions](daily/README.md)
 - **Weekly** · [Latest: 2026-W48](weekly/2026/2026-W48.md) · [All weekly editions](weekly/README.md)
 - **Monthly** · [Latest: 2026-11](monthly/2026/2026-11.md) · [All monthly editions](monthly/README.md)
+- **Yearly** · [All yearly editions](yearly/README.md)
 
 ## Standings
 

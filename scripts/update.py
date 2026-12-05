@@ -3,7 +3,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from functools import cache, partial
 import json
 import os
@@ -12,6 +12,7 @@ import re
 import subprocess
 import sys
 from urllib.parse import quote, urlencode
+from zoneinfo import ZoneInfo
 
 from board_icons import IconStore
 from presentation import (
@@ -285,6 +286,13 @@ def homepage(root, usage_boards):
             }
             entries = [(path.stem, path.relative_to(root / period).as_posix()) for path in paths]
             write(root, f"{period}/README.md", render_index(period, entries))
+    yearly_index = root / "yearly/README.md"
+    if yearly_index.is_file():
+        links["yearly"] = "yearly/README.md"
+        yearly = sorted(yearly_index.parent.glob("[0-9][0-9][0-9][0-9].md"), reverse=True)
+        if yearly:
+            latest_editions["yearly"] = {"path": yearly[0].relative_to(root).as_posix(),
+                                        "id": yearly[0].stem}
     if (root / "rankings/projects.md").exists():
         links["projects"] = "rankings/projects.md"
     if (root / "rankings/models.md").exists():
@@ -335,6 +343,59 @@ def homepage(root, usage_boards):
                                         editions=latest_editions, charts=charts))
 
 
+def scheduled_year(today):
+    return today.year - 1 if (today.month, today.day) == (1, 1) else None
+
+
+def annual_edition(root, year, dates, board):
+    target = Path("yearly") / f"{year}.md"
+    if (root / target).is_file():
+        return
+    start, end = f"{year}-01-01", f"{year}-12-31"
+    previous_close = f"{year - 1}-12-31"
+    observed = sorted(d for d in dates if start <= d <= end)
+    if not observed:
+        WARNINGS.append(f"No open-source snapshots for {year}")
+        return
+    baseline = previous_close if previous_close in dates else observed[0]
+    close = observed[-1]
+    if baseline >= close:
+        WARNINGS.append(f"Yearly {year} needs two distinct project snapshots")
+        return
+
+    old, new = project_rows(baseline), project_rows(close)
+    if not old or not new:
+        WARNINGS.append(f"Cannot publish yearly {year} without both project snapshots")
+        return
+    starting_stars = {row["repo"].lower(): row["stars"] for row in old}
+    ranked = []
+    for row in new:
+        initial = starting_stars.get(row["repo"].lower())
+        created = str(row.get("created_at") or "")[:10]
+        if initial is None and baseline < created <= close:
+            initial = 0
+        if initial is not None and row["stars"] > initial:
+            ranked.append(dict(row, gain=row["stars"] - initial))
+    ranked.sort(key=lambda row: (-row["gain"], row["repo"].lower()))
+    content = board("Open-source projects by net stars gained",
+                    inbound("/open-source", "yearly_projects"), ranked, "repo",
+                    ("Net stars gained", "gain"), 50, detail=repo_link,
+                    window=f"{baseline} to {close}", source_label="Open-source data on AI Rank ↗")
+    if not content:
+        WARNINGS.append(f"No measurable project gains for yearly {year}")
+        return
+    notes = [
+        f"**Project snapshot coverage:** {baseline} to {close}. Net gains are the difference between "
+        "the two snapshots. Projects created during that window start at zero.",
+        "The model and app sources currently publish day, week and month windows. "
+        "Yearly token rankings require a full-year source.",
+    ]
+    write(root, target, render_edition(str(year), "yearly", {("Open Source", "repos"): content},
+                                       inbound("/", "yearly_footer"), notes))
+    paths = sorted((root / "yearly").glob("[0-9][0-9][0-9][0-9].md"), reverse=True)
+    write(root, "yearly/README.md", render_index("yearly", [(p.stem, p.name) for p in paths]))
+
+
 def bounds(cadence, selected):
     if cadence == "weekly":
         begin = selected - timedelta(days=selected.weekday())
@@ -356,7 +417,11 @@ def main():
     parser.add_argument("--date", type=date.fromisoformat, help="Recover the edition containing this date")
     parser.add_argument("--cadence", choices=PERIODS, default="daily")
     parser.add_argument("--sample", action="store_true", help="Generate only the home and one daily sample")
+    parser.add_argument("--scheduled", action="store_true", help="Run the daily workflow and publish the yearly edition on January 1")
     args = parser.parse_args()
+    if args.scheduled and (args.date or args.sample or args.cadence != "daily"):
+        parser.error("--scheduled is only available for a normal daily run")
+    year = scheduled_year(datetime.now(ZoneInfo("Asia/Shanghai")).date()) if args.scheduled else None
     icons = IconStore(args.output)
     board = partial(render_board, icon=icons.reference)
     if args.cadence != "daily":
@@ -427,6 +492,8 @@ def main():
         for group, key in (("Models", "models"), ("Apps", "apps")):
             if group not in latest or (date.fromisoformat(dates[0]) - date.fromisoformat(latest[group][0])).days > 2:
                 STALE.append(f"No recent daily snapshot for {key} as of {dates[0]}")
+    if year is not None:
+        annual_edition(args.output, year, dates, board)
     homepage(args.output, latest)
     icons.save()
     return report_status()

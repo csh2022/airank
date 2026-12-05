@@ -44,6 +44,8 @@ jobs:
           set +e
           if [[ -n "$EDITION_DATE" ]]; then
             python3 -B scripts/update.py --cadence "$EDITION_CADENCE" --date "$EDITION_DATE"
+          elif [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            python3 -B scripts/update.py --scheduled
           else
             python3 -B scripts/update.py
           fi
@@ -53,7 +55,7 @@ jobs:
             exit "$status"
           fi
           printf 'source_status=%s\n' "$status" >> "$GITHUB_OUTPUT"
-          for path in README.md daily weekly monthly rankings assets; do
+          for path in README.md daily weekly monthly yearly rankings assets; do
             if [[ -e "$path" ]] || [[ -n "$(git ls-files -- "$path")" ]]; then
               git add -A -- "$path"
             fi
