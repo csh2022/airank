@@ -6,6 +6,8 @@ import unicodedata
 from decimal import Decimal
 from urllib.parse import parse_qs, quote, urlparse
 
+from board_icons import ASSET_DIR
+
 GROUPS = ("Open Source", "Models", "Apps")
 HOME_KEYS = {"Open Source": "repos", "Models": "usage", "Apps": "usage"}
 PERIOD_TITLES = {"daily": "Daily", "weekly": "Weekly", "monthly": "Monthly"}
@@ -102,7 +104,7 @@ def meta_line(window, link):
     return f"<sub>{' · '.join(parts)}</sub>"
 
 
-def render_board(title, link, rows, name, metric, limit, detail=None, window=None):
+def render_board(title, link, rows, name, metric, limit, detail=None, window=None, icon=None):
     rows = (rows or [])[:limit]
     described = any(description(row) for row in rows)
     lines = [f"| # | {column(name, link)} | {cell(metric[0])} |", "| ---: | :--- | ---: |"]
@@ -120,7 +122,8 @@ def render_board(title, link, rows, name, metric, limit, detail=None, window=Non
         summary = description(row)
         if summary:
             entry += f"<br>{summary}"
-        lines.append(f"| {len(seen)} | {entry} | {figure(value, metric[1])} |")
+        mark = icon(row, name) if icon else ""
+        lines.append(f"| {len(seen)} | {mark}{entry} | {figure(value, metric[1])} |")
     if not seen:
         return ""
     return f"### {cell(title)}\n\n{meta_line(cell(window) if window else None, link)}\n\n" + "\n".join(lines) + "\n"
@@ -137,9 +140,14 @@ def tidy(body):
     return "\n".join(lines)
 
 
-def block(group, key, body):
+def image_paths(body, prefix=""):
+    return re.sub(rf'(?<=src=")(?:\.\./)*(?={ASSET_DIR}/)', prefix, body)
+
+
+def block(group, key, body, prefix):
+    body = image_paths(tidy(body), prefix)
     return [f'<a id="{anchor(f"{group}-{key}")}"></a>', "",
-            f"<!-- board: {group}/{key} -->", tidy(body), "<!-- end board -->", ""]
+            f"<!-- board: {group}/{key} -->", body, "<!-- end board -->", ""]
 
 
 def rank(order, key):
@@ -170,7 +178,7 @@ def render_edition(identifier, period, sections, site_link):
             continue
         usage = usage or group != "Open Source"
         for key, body in items:
-            lines.extend(block(group, key, body))
+            lines.extend(block(group, key, body, "../../"))
     lines.extend(footer(site_link, usage, "../../docs/methodology.md"))
     return "\n".join(lines) + "\n"
 
@@ -196,7 +204,7 @@ def render_standings(group, sections, site_link):
         if window:
             lines.extend([f"## {WINDOWS[window]}", ""])
         for _, key, body in items:
-            lines.extend(block(group, key, body))
+            lines.extend(block(group, key, body, "../"))
     if not windows:
         lines.extend(["_No ranking available yet._", ""])
     lines.extend(footer(site_link, group != "Open Source", "../docs/methodology.md"))
@@ -242,7 +250,8 @@ def parse_rows(text):
         match = ROW.match(line)
         if not match:
             continue
-        name = match[2].split("<br>")[0].strip().strip("*").strip()
+        entry = re.sub(rf'^\s*<img src="(?:\.\./)*{ASSET_DIR}/[^"]+"[^>]*>\s*', "", match[2])
+        name = entry.split("<br>")[0].strip().strip("*").strip()
         link = re.fullmatch(r"\[(.+?)\]\((\S+?)\)", name)
         name, target = (link[1], link[2]) if link else (name, None)
         rows.append((html.unescape(name), target, html.unescape(match[3].strip())))

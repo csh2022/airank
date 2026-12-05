@@ -4,7 +4,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
-from functools import cache
+from functools import cache, partial
 import json
 import os
 from pathlib import Path
@@ -13,8 +13,9 @@ import subprocess
 import sys
 from urllib.parse import quote, urlencode
 
+from board_icons import IconStore
 from presentation import (
-    render_board as board, render_edition, render_home, render_index,
+    image_paths, render_board, render_edition, render_home, render_index,
     render_momentum_chart, render_rising_chart, render_standings, render_usage_chart,
 )
 
@@ -57,7 +58,7 @@ def repo_link(name):
     return inbound(f"/repo/{quote(name, safe='/')}", "project_detail")
 
 
-def usage(group, rows, start, end, period, *, category=None, sort=None):
+def usage(group, rows, start, end, period, *, category=None, sort=None, board=render_board):
     params = {"period": period}
     if category:
         params["category"] = category
@@ -74,7 +75,7 @@ def usage(group, rows, start, end, period, *, category=None, sort=None):
                  window=start if start == end else f"{start} to {end}")
 
 
-def daily(snapshot, include_secondary):
+def daily(snapshot, include_secondary, board):
     result = {group: {} for group in GROUPS}
     for endpoint, title, name, field, label, size, path in (
         ("repos", "Rising today", "repo", "star_1d", "Stars gained", 20, "/open-source"),
@@ -101,11 +102,11 @@ def daily(snapshot, include_secondary):
     for group, naming, field in (("Models", "models", "top"), ("Apps", "apps", "most_used")):
         data = ecosystem.get(naming) or {}
         if data.get("start_date") == data.get("end_date") == snapshot:
-            result[group]["usage"] = usage(naming, data.get(field), snapshot, snapshot, "day")
+            result[group]["usage"] = usage(naming, data.get(field), snapshot, snapshot, "day", board=board)
     return result
 
 
-def period_boards(cadence, start, end, descriptions):
+def period_boards(cadence, start, end, descriptions, board):
     entries = api("insights", cadence=cadence, period=start).get("report") or {}
     report = entries.get("en") or {}
     if report.get("start") != start or report.get("end") != end:
@@ -126,7 +127,7 @@ def period_boards(cadence, start, end, descriptions):
         ranked = rankings.get(naming) or {}
         a, b = ranked.get("start_date"), ranked.get("end_date")
         if a and b and ranked.get(field):
-            result[group] = {"usage": usage(naming, ranked[field], a, b, period)}
+            result[group] = {"usage": usage(naming, ranked[field], a, b, period, board=board)}
     return result
 
 
@@ -147,7 +148,7 @@ def write(root, path, content):
 def read_sections(path):
     if not path.exists():
         return {}
-    return {(group, key): body for group, key, body in re.findall(
+    return {(group, key): image_paths(body) for group, key, body in re.findall(
         r"<!-- board: ([^/\n]+)/([\w-]+) -->\n(.*?)<!-- end board -->", path.read_text(), re.S)}
 
 
@@ -162,7 +163,7 @@ def edition(root, period, start, changes):
     write(root, path, render_edition(identifier, period, sections, inbound("/", period + "_footer")))
 
 
-def website_usage():
+def website_usage(board):
     specs = [("Models", "models/openrouter", {"category": category})
              for category in MODEL_CATEGORIES]
     specs += [("Apps", "apps/openrouter", {"category": category, "sort": sort})
@@ -178,7 +179,7 @@ def website_usage():
         if not start or not end or not rows:
             return None
         key = "-".join(params.values())
-        text = usage(group.lower(), rows, start, end, period, **params)
+        text = usage(group.lower(), rows, start, end, period, board=board, **params)
         return group, period, key, start, end, text
 
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -192,7 +193,7 @@ def matching_site_usage(start, end, result, current, period):
             result[group]["usage" if primary else key] = text
 
 
-def latest_usage(period="day"):
+def latest_usage(period="day", board=render_board):
     result = {}
     for group, endpoint, path, extras in (
         ("Models", "models/openrouter", "/models", {"category": "text"}),
@@ -202,7 +203,7 @@ def latest_usage(period="day"):
         source = data.get("source") or {}
         start, end = source.get("start_date"), source.get("end_date")
         if start and end and data.get("entries"):
-            result[group] = (end, usage(path[1:], data["entries"], start, end, period, **extras))
+            result[group] = (end, usage(path[1:], data["entries"], start, end, period, board=board, **extras))
     return result
 
 
@@ -224,7 +225,7 @@ def project_descriptions(rows):
     return {row["repo"].lower(): row.get("description", "") for row in rows}
 
 
-def project_standings(root, snapshot, rows):
+def project_standings(root, snapshot, rows, board):
     if not rows:
         return
     sections = {}
@@ -243,7 +244,7 @@ def standings(root, path, group, sections):
     write(root, path, render_standings(group, sections, inbound("/", placement)))
 
 
-def usage_standings(root, current):
+def usage_standings(root, current, board):
     for group in ("Models", "Apps"):
         path = f"rankings/{group.lower()}.md"
         sections = read_sections(root / path)
@@ -251,12 +252,12 @@ def usage_standings(root, current):
             if group == board_group:
                 sections[(group, f"{window}-{key}")] = text
         if group == "Models":
-            rated_standings(sections)
+            rated_standings(sections, board)
         if sections:
             standings(root, path, group, sections)
 
 
-def rated_standings(sections):
+def rated_standings(sections, board):
     for category in RATING_CATEGORIES:
         data = api("models", category=category)
         dated = (data.get("source") or {}).get("publish_date")
@@ -356,6 +357,8 @@ def main():
     parser.add_argument("--cadence", choices=PERIODS, default="daily")
     parser.add_argument("--sample", action="store_true", help="Generate only the home and one daily sample")
     args = parser.parse_args()
+    icons = IconStore(args.output)
+    board = partial(render_board, icon=icons.reference)
     if args.cadence != "daily":
         if not args.date or args.sample:
             parser.error("--cadence weekly or monthly requires --date")
@@ -364,11 +367,12 @@ def main():
         if not isinstance(snapshots, list) or not snapshots:
             raise SystemExit("No published snapshot index available")
         latest_snapshot = max(row["Date"] for row in snapshots)
-        changes = period_boards(args.cadence, start, end, project_descriptions(project_rows(latest_snapshot)))
+        changes = period_boards(args.cadence, start, end, project_descriptions(project_rows(latest_snapshot)), board)
         if not changes:
             raise SystemExit("No published report for the requested period")
         edition(args.output, args.cadence, start, changes)
         homepage(args.output, {})
+        icons.save()
         return report_status()
     snapshots = api("snapshots")
     if not isinstance(snapshots, list) or not snapshots:
@@ -377,8 +381,8 @@ def main():
     if args.date and args.date.isoformat() not in dates:
         raise SystemExit("No published snapshot for the requested date")
     target_dates = [args.date.isoformat()] if args.date else dates[:1 if args.sample else 7]
-    latest = latest_usage()
-    current = website_usage() if not args.sample and not args.date else []
+    latest = latest_usage(board=board)
+    current = website_usage(board) if not args.sample and not args.date else []
     for snapshot in target_dates:
         if not args.sample and not args.date and snapshot != dates[0]:
             existing = read_sections(args.output / "daily" / snapshot[:4] / f"{snapshot}.md")
@@ -386,7 +390,7 @@ def main():
                    (("Open Source", "repos"), ("Open Source", "devs"), ("Open Source", "bots"),
                     ("Models", "usage"), ("Apps", "usage"))):
                 continue
-        changes = daily(snapshot, include_secondary=True)
+        changes = daily(snapshot, include_secondary=True, board=board)
         for group, (day, content) in latest.items():
             if day == snapshot:
                 changes[group]["usage"] = content
@@ -394,9 +398,9 @@ def main():
             matching_site_usage(snapshot, snapshot, changes, current, "day")
         edition(args.output, "daily", snapshot, changes)
     if not args.sample and not args.date:
-        usage_standings(args.output, current)
+        usage_standings(args.output, current, board)
         rows = project_rows(dates[0])
-        project_standings(args.output, dates[0], rows)
+        project_standings(args.output, dates[0], rows, board)
         descriptions = project_descriptions(rows)
         for cadence in ("weekly", "monthly"):
             frequency = "week" if cadence == "weekly" else "month"
@@ -404,7 +408,7 @@ def main():
             for item in listed:
                 en = item["en"]
                 start, end = en["start"], en["end"]
-                changes = period_boards(cadence, start, end, descriptions)
+                changes = period_boards(cadence, start, end, descriptions, board)
                 for group in GROUPS:
                     changes.setdefault(group, {})
                 matching_site_usage(start, end, changes, current, frequency)
@@ -424,6 +428,7 @@ def main():
             if group not in latest or (date.fromisoformat(dates[0]) - date.fromisoformat(latest[group][0])).days > 2:
                 STALE.append(f"No recent daily snapshot for {key} as of {dates[0]}")
     homepage(args.output, latest)
+    icons.save()
     return report_status()
 
 
