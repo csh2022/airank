@@ -35,9 +35,6 @@
 | 20 | **Lemonade**<br>The AI tool for Roblox games. | 46.2B |
 <!-- end board -->
 
-<details>
-<summary><b>More rankings</b></summary>
-
 <a id="apps-day-all-trending"></a>
 
 <!-- board: Apps/day-all-trending -->
@@ -257,8 +254,6 @@
 | 10 | **WyvernChat** | 174M |
 <!-- end board -->
 
-</details>
-
 ## Weekly
 
 <a id="apps-week-all-popular"></a>
@@ -291,9 +286,6 @@
 | 19 | **Letta**<br>Platform for stateful agents: AI with advanced memory that can learn and self-improve over time. | 342B |
 | 20 | **Portkey AI**<br>Control panel for AI apps | 305B |
 <!-- end board -->
-
-<details>
-<summary><b>More rankings</b></summary>
 
 <a id="apps-week-all-trending"></a>
 
@@ -517,8 +509,6 @@
 | 10 | **Tavo** | 9.16B |
 <!-- end board -->
 
-</details>
-
 ## Monthly
 
 <a id="apps-month-all-popular"></a>
@@ -551,9 +541,6 @@
 | 19 | **HighLevel** | 1.7T |
 | 20 | **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 1.27T |
 <!-- end board -->
-
-<details>
-<summary><b>More rankings</b></summary>
 
 <a id="apps-month-all-trending"></a>
 
@@ -774,8 +761,6 @@
 | 9 | **SkyrimNet** | 49B |
 | 10 | **JuicyChat** | 21.3B |
 <!-- end board -->
-
-</details>
 
 ---
 

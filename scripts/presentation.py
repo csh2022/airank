@@ -6,7 +6,6 @@ import unicodedata
 from urllib.parse import parse_qs, urlparse
 
 GROUPS = ("Open Source", "Models", "Apps")
-PRIMARY = {("Open Source", "repos"), ("Models", "usage"), ("Apps", "usage")}
 HOME_KEYS = {"Open Source": "repos", "Models": "usage", "Apps": "usage"}
 PERIOD_TITLES = {"daily": "Daily", "weekly": "Weekly", "monthly": "Monthly"}
 STANDING_TITLES = {"projects": "Projects", "models": "Models", "apps": "Apps"}
@@ -32,9 +31,6 @@ STANDING_ORDER = {
     "Apps": SECTION_ORDER["Apps"][1:],
 }
 WINDOWS = {"day": "Daily", "week": "Weekly", "month": "Monthly", "rated": "Ratings"}
-STANDING_PRIMARY = {"text", "all-popular", "overall"}
-FAMILIES = (("devs", "Developers and bots"), ("bots", "Developers and bots"),
-            ("countries-", "Countries"), ("cities-", "Cities"))
 
 DESCRIPTION_WIDTH = 140
 HOME_ROWS = 5
@@ -145,29 +141,6 @@ def block(group, key, body):
             f"<!-- board: {group}/{key} -->", tidy(body), "<!-- end board -->", ""]
 
 
-def family(group, key):
-    if group == "Open Source":
-        for prefix, label in FAMILIES:
-            if key.startswith(prefix):
-                return label
-    return "More rankings"
-
-
-def layout(group, items, primary):
-    lines, folds = [], {}
-    for key, body in items:
-        if primary(key):
-            lines.extend(block(group, key, body))
-        else:
-            folds.setdefault(family(group, key), []).append((key, body))
-    for label, boards in folds.items():
-        lines.extend(["<details>", f"<summary><b>{label}</b></summary>", ""])
-        for key, body in boards:
-            lines.extend(block(group, key, body))
-        lines.extend(["</details>", ""])
-    return lines
-
-
 def rank(order, key):
     return order.index(key) if key in order else len(order)
 
@@ -195,7 +168,8 @@ def render_edition(identifier, period, sections, site_link):
             lines.extend(["_No ranking available for this edition._", ""])
             continue
         usage = usage or group != "Open Source"
-        lines.extend(layout(group, items, lambda key: (group, key) in PRIMARY))
+        for key, body in items:
+            lines.extend(block(group, key, body))
     lines.extend(footer(site_link, usage, "../../docs/methodology.md"))
     return "\n".join(lines) + "\n"
 
@@ -220,8 +194,8 @@ def render_standings(group, sections, site_link):
         items = sorted(windows[window], key=lambda item: rank(STANDING_ORDER.get(group, ()), item[0]))
         if window:
             lines.extend([f"## {WINDOWS[window]}", ""])
-        primary = {key for rest, key, _ in items if window is None or rest in STANDING_PRIMARY}
-        lines.extend(layout(group, [(key, body) for _, key, body in items], primary.__contains__))
+        for _, key, body in items:
+            lines.extend(block(group, key, body))
     if not windows:
         lines.extend(["_No ranking available yet._", ""])
     lines.extend(footer(site_link, group != "Open Source", "../docs/methodology.md"))

@@ -35,9 +35,6 @@
 | 20 | GLM 5.2 | 137B |
 <!-- end board -->
 
-<details>
-<summary><b>More rankings</b></summary>
-
 <a id="models-day-image"></a>
 
 <!-- board: Models/day-image -->
@@ -244,8 +241,6 @@
 | 20 | GPT-5 Nano (batch) |  |
 <!-- end board -->
 
-</details>
-
 ## Weekly
 
 <a id="models-week-text"></a>
@@ -278,9 +273,6 @@
 | 19 | GLM 5.2 | 1.02T |
 | 20 | DeepSeek V4 Pro 0813 | 977B |
 <!-- end board -->
-
-<details>
-<summary><b>More rankings</b></summary>
 
 <a id="models-week-image"></a>
 
@@ -488,8 +480,6 @@
 | 20 | GPT-5 Nano (batch) |  |
 <!-- end board -->
 
-</details>
-
 ## Monthly
 
 <a id="models-month-text"></a>
@@ -522,9 +512,6 @@
 | 19 | Claude Sonnet 5.5 (batch) | 4.23T |
 | 20 | GPT-6 Astra (batch) | 4.14T |
 <!-- end board -->
-
-<details>
-<summary><b>More rankings</b></summary>
 
 <a id="models-month-image"></a>
 
@@ -732,8 +719,6 @@
 | 20 | Gemini 3.5 Flash Lite (batch) |  |
 <!-- end board -->
 
-</details>
-
 ## Ratings
 
 <a id="models-rated-overall"></a>
@@ -766,9 +751,6 @@
 | 19 | Gemini 3.1 Pro Preview | 1,487 |
 | 20 | Gemini 3 Pro | 1,485 |
 <!-- end board -->
-
-<details>
-<summary><b>More rankings</b></summary>
 
 <a id="models-rated-coding"></a>
 
@@ -895,8 +877,6 @@
 | 9 | Gemini 3.8 Flash (High) | 1,503 |
 | 10 | Claude Opus 5.5 (High) | 1,501 |
 <!-- end board -->
-
-</details>
 
 ---
 
