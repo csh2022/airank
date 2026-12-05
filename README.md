@@ -55,6 +55,11 @@ Models with the most token usage on OpenRouter.
 | 3 | GPT-6 Luna (batch) | 824B |
 | 4 | GLM 5.3 (batch) | 773B |
 | 5 | Claude Opus 5.5 (batch) | 733B |
+| 6 | DeepSeek V4 Flash 0731 | 600B |
+| 7 | Muse Spark 1.3 Contributor | 425B |
+| 8 | DeepSeek V4 Flash 0423 | 418B |
+| 9 | Qwen3.6 35B A3B | 386B |
+| 10 | Claude Sonnet 5.5 (batch) | 328B |
 <!-- end board -->
 
 [All models standings](rankings/models.md) · Newer weekly data (2026-11-23 to 2026-11-29): [Weekly 2026-W48](weekly/2026/2026-W48.md#models)
@@ -73,72 +78,26 @@ Apps with the most token usage on OpenRouter.
 | 3 | **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 525B |
 | 4 | **pi**<br>There are many coding agents, but this one is yours. | 424B |
 | 5 | **Cline**<br>Cline is an open-source AI coding agent that lives inside your IDE, autonomously exploring your codebase, editing files, running terminal… | 369B |
+| 6 | **Freebuff**<br>Powerful coding models, funded by ads | 339B |
+| 7 | **omp** | 268B |
+| 8 | **Codex**<br>A coding agent that helps you build and ship with AI | 190B |
+| 9 | **DeepSeek Harness** | 188B |
+| 10 | **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 183B |
 <!-- end board -->
 
 [All apps standings](rankings/apps.md) · Newer weekly data (2026-11-23 to 2026-11-29): [Weekly 2026-W48](weekly/2026/2026-W48.md#apps)
 
 ## Editions
 
-Each edition is a dated Markdown file. Daily follows the open-source snapshots, weekly runs Monday to Sunday, and monthly covers the calendar month.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<img src="assets/icons/daily.svg" width="44" height="44" alt="">
-<h3><a href="daily/2026/2026-12-06.md">Daily · 2026-12-06</a></h3>
-1. <a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a> <code>+2,063</code><br>
-2. <a href="https://github.com/stablyai/orca">stablyai/orca</a> <code>+1,758</code><br>
-3. <a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> <code>+1,524</code><br>
-<br><a href="daily/README.md">All daily editions →</a>
-</td>
-<td width="33%" valign="top">
-<img src="assets/icons/weekly.svg" width="44" height="44" alt="">
-<h3><a href="weekly/2026/2026-W48.md">Weekly · 2026-W48</a></h3>
-<sub>2026-11-23 to 2026-11-29</sub><br>
-1. <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> <code>+12,123</code><br>
-2. <a href="https://github.com/stablyai/orca">stablyai/orca</a> <code>+10,694</code><br>
-3. <a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> <code>+9,852</code><br>
-<sub>Top model</sub> <b>DeepSeek V4.1 Flash 1017 (TEE)</b> <code>99.99T</code><br>
-<sub>Top app</sub> <b>Hermes Agent</b> <code>13.42T</code><br>
-<br><a href="weekly/README.md">All weekly editions →</a>
-</td>
-<td width="33%" valign="top">
-<img src="assets/icons/monthly.svg" width="44" height="44" alt="">
-<h3><a href="monthly/2026/2026-11.md">Monthly · 2026-11</a></h3>
-<sub>2026-11-01 to 2026-11-30</sub><br>
-1. <a href="https://github.com/morluto/rea">morluto/rea</a> <code>+68,925</code><br>
-2. <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> <code>+49,416</code><br>
-3. <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model">Ebony-Vinyl/dsh-our-free-model</a> <code>+36,401</code><br>
-<sub>Top model</sub> <b>DeepSeek V4.1 Flash 1017 (batch)</b> <code>9.44T</code><br>
-<sub>Top app</sub> <b>Hermes Agent</b> <code>2.29T</code><br>
-<br><a href="monthly/README.md">All monthly editions →</a>
-</td>
-</tr>
-</table>
+- **Daily** · [Latest: 2026-12-06](daily/2026/2026-12-06.md) · [All daily editions](daily/README.md)
+- **Weekly** · [Latest: 2026-W48](weekly/2026/2026-W48.md) · [All weekly editions](weekly/README.md)
+- **Monthly** · [Latest: 2026-11](monthly/2026/2026-11.md) · [All monthly editions](monthly/README.md)
 
 ## Standings
 
-The full current tables, updated whenever new data is published.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<img src="assets/icons/projects.svg" width="44" height="44" alt="">
-<h3><a href="rankings/projects.md">Projects</a></h3>
-Rising this week and the most-starred AI projects.
-</td>
-<td width="33%" valign="top">
-<img src="assets/icons/models.svg" width="44" height="44" alt="">
-<h3><a href="rankings/models.md">Models</a></h3>
-Usage by category for the day, week and month, plus ratings.
-</td>
-<td width="33%" valign="top">
-<img src="assets/icons/apps.svg" width="44" height="44" alt="">
-<h3><a href="rankings/apps.md">Apps</a></h3>
-Most-used and rising apps by category for the day, week and month.
-</td>
-</tr>
-</table>
+- [Open-source project rankings](rankings/projects.md)
+- [AI model rankings](rankings/models.md)
+- [AI app rankings](rankings/apps.md)
 
 ---
 

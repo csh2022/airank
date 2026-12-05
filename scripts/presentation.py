@@ -8,7 +8,7 @@ from urllib.parse import parse_qs, quote, urlparse
 GROUPS = ("Open Source", "Models", "Apps")
 HOME_KEYS = {"Open Source": "repos", "Models": "usage", "Apps": "usage"}
 PERIOD_TITLES = {"daily": "Daily", "weekly": "Weekly", "monthly": "Monthly"}
-STANDING_TITLES = {"projects": "Projects", "models": "Models", "apps": "Apps"}
+STANDING_TITLES = {"projects": "Open-source project rankings", "models": "AI model rankings", "apps": "AI app rankings"}
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December")
 
@@ -33,7 +33,7 @@ STANDING_ORDER = {
 WINDOWS = {"day": "Daily", "week": "Weekly", "month": "Monthly", "rated": "Ratings"}
 
 DESCRIPTION_WIDTH = 140
-HOME_ROWS = 5
+HOME_ROWS = 10
 GAIN_FIELDS = {"star_1d", "star_7d", "gain", "token_delta"}
 NAME_LABELS = {"repo": "Project", "User": "Developer", "login": "Bot"}
 PATH_LABELS = {"/models": "Model", "/apps": "App"}
@@ -206,18 +206,10 @@ def render_standings(group, sections, site_link):
 # Root README and its data-driven charts
 # ---------------------------------------------------------------------------
 
-HOME_LIMITS = {"Open Source": 10, "Models": 5, "Apps": 5}
 HOME_DEKS = {
     "Open Source": "AI projects gaining the most GitHub stars in the latest daily snapshot.",
     "Models": "Models with the most token usage on OpenRouter.",
     "Apps": "Apps with the most token usage on OpenRouter.",
-}
-EDITION_ICONS = {period: f"assets/icons/{period}.svg" for period in PERIOD_TITLES}
-STANDING_ICONS = {key: f"assets/icons/{key}.svg" for key in STANDING_TITLES}
-STANDING_NOTES = {
-    "projects": "Rising this week and the most-starred AI projects.",
-    "models": "Usage by category for the day, week and month, plus ratings.",
-    "apps": "Most-used and rising apps by category for the day, week and month.",
 }
 BADGE_COLOR = "6366f1"
 CHART_FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
@@ -369,34 +361,6 @@ def render_momentum_chart(boards, limit=8, days=7):
     return svg(width, top + step * len(ranked) - 4, f"Daily list appearances, {first} to {last}", body)
 
 
-def edition_card(period, info, index_link):
-    sections = info.get("sections") or {}
-    path = esc(info["path"])
-    lines = [f'<img src="{EDITION_ICONS[period]}" width="44" height="44" alt="">',
-             f'<h3><a href="{path}">{PERIOD_TITLES[period]} · {esc(info["id"])}</a></h3>']
-    projects = sections.get(("Open Source", "repos"), "")
-    window = board_window(projects)
-    if window and window != info["id"]:
-        lines.append(f"<sub>{esc(window)}</sub><br>")
-    for rank_number, (name, target, value) in enumerate(parse_rows(to_github(projects))[:3], 1):
-        label = f'<a href="{esc(target)}">{esc(name)}</a>' if target else esc(name)
-        lines.append(f"{rank_number}. {label} <code>{esc(value)}</code><br>")
-    for group, label in (("Models", "Top model"), ("Apps", "Top app")):
-        rows = parse_rows(sections.get((group, "usage"), ""))
-        if rows:
-            lines.append(f"<sub>{label}</sub> <b>{esc(rows[0][0])}</b> <code>{esc(rows[0][2])}</code><br>")
-    if index_link:
-        lines.append(f'<br><a href="{esc(index_link)}">All {period} editions →</a>')
-    return "\n".join(lines)
-
-
-def card_table(cards):
-    width = f"{100 // max(len(cards), 1)}%"
-    # No blank lines inside cells: the card is raw HTML and must not be re-read as Markdown.
-    cells = [f'<td width="{width}" valign="top">\n{card}\n</td>' for card in cards]
-    return ["<table>", "<tr>", *cells, "</tr>", "</table>", ""]
-
-
 def fresher(group, date, editions):
     """Point to a weekly or monthly board whose data is newer than the daily preview."""
     best = None
@@ -452,7 +416,7 @@ def render_home(previews, links, site_link, editions=None, charts=None):
             # only site link lives in the footer, so older site links are dropped here.
             body = [line for line in text.strip().splitlines() if "airanks.app" not in line]
         else:
-            title, table = preview(text, HOME_LIMITS[group])
+            title, table = preview(text)
             date = item["date"]
             label = f"{title} · " if title else ""
             body = [f"<sub>{label}Data: {date}</sub>", "", *table]
@@ -473,23 +437,24 @@ def render_home(previews, links, site_link, editions=None, charts=None):
             lines.extend([f'<img src="{esc(charts["momentum"])}" alt="Dot matrix of projects that made the daily list most often" width="100%">', ""])
 
     if editions or any(key in PERIOD_TITLES for key in links):
-        lines.extend(["## Editions", "",
-                      "Each edition is a dated Markdown file. Daily follows the open-source snapshots, "
-                      "weekly runs Monday to Sunday, and monthly covers the calendar month.", ""])
-        if editions:
-            lines.extend(card_table([edition_card(period, info, links.get(period))
-                                     for period, info in editions.items()]))
-        else:
-            lines.extend([" · ".join(f"[{PERIOD_TITLES[key]}]({target})" for key, target in links.items()
-                                     if key in PERIOD_TITLES), ""])
+        lines.extend(["## Editions", ""])
+        for period, title in PERIOD_TITLES.items():
+            info = editions.get(period)
+            index = links.get(period)
+            entries = []
+            if info:
+                entries.append(f"[Latest: {info['id']}]({info['path']})")
+            if index:
+                entries.append(f"[All {period} editions]({index})")
+            if entries:
+                lines.append(f"- **{title}** · " + " · ".join(entries))
+        lines.append("")
 
     standings = [(key, target) for key, target in links.items() if key in STANDING_TITLES]
     if standings:
-        lines.extend(["## Standings", "", "The full current tables, updated whenever new data is published.", ""])
-        lines.extend(card_table([
-            f'<img src="{STANDING_ICONS[key]}" width="44" height="44" alt="">\n'
-            f'<h3><a href="{esc(target)}">{STANDING_TITLES[key]}</a></h3>\n{esc(STANDING_NOTES[key])}'
-            for key, target in standings]))
+        lines.extend(["## Standings", ""])
+        lines.extend(f"- [{STANDING_TITLES[key]}]({target})" for key, target in standings)
+        lines.append("")
 
     lines.extend(footer(site_link, usage, links.get("methodology")))
     return "\n".join(lines) + "\n"
