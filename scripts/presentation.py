@@ -3,6 +3,7 @@
 import html
 import re
 import unicodedata
+from decimal import Decimal
 from urllib.parse import parse_qs, quote, urlparse
 
 GROUPS = ("Open Source", "Models", "Apps")
@@ -293,33 +294,45 @@ def svg(width, height, title, body):
             f"<title>{esc(title)}</title><style>{style}</style>{gradient}{''.join(body)}</svg>\n")
 
 
-def render_rising_chart(date, board, limit=10):
-    """Horizontal bars of one day's stars gained, read from a daily Open Source/repos board."""
-    rows = [(name, number(value)) for name, _, value in parse_rows(board)][:limit]
-    rows = [(name, value) for name, value in rows if value and value > 0]
+def render_rising_chart(date, board, limit=HOME_ROWS):
+    rows = [(name, number(value), value) for name, _, value in parse_rows(board)[:limit]]
+    return render_bar_chart("Stars gained in one day", date, rows)
+
+
+def render_usage_chart(group, date, board):
+    rows = []
+    for name, _, value in parse_rows(board)[:HOME_ROWS]:
+        match = re.fullmatch(r"([0-9]+(?:\.[0-9]+)?)\s*([KMBT]?)", value.replace(",", ""))
+        if match:
+            scale = 10 ** (3 * ("KMBT".index(match[2]) + 1)) if match[2] else 1
+            rows.append((name, Decimal(match[1]) * scale, value))
+    return render_bar_chart(f"{group} ranked by token usage", date, rows)
+
+
+def render_bar_chart(title, date, rows):
+    rows = [(name, value, label) for name, value, label in rows if value and value > 0]
     if not rows:
         return ""
     width, left, right, top, step = 880, 300, 92, 70, 30
     span = width - left - right
-    peak = max(value for _, value in rows)
-    body = ['<text x="0" y="24" font-size="18" font-weight="600">Stars gained in one day</text>',
-            f'<text x="0" y="46" font-size="12" class="muted">Top {len(rows)} projects · Data: {esc(date)}</text>']
-    for index, (name, value) in enumerate(rows):
+    peak = max(value for _, value, _ in rows)
+    body = [f'<text x="0" y="24" font-size="18" font-weight="600">{esc(title)}</text>',
+            f'<text x="0" y="46" font-size="12" class="muted">Top {len(rows)} · Data: {esc(date)}</text>']
+    for index, (name, value, label) in enumerate(rows):
         y = top + index * step
         bar = max(6, round(span * value / peak))
         body += [f'<text x="0" y="{y + 15}" font-size="12" class="muted">{index + 1}</text>',
                  f'<text x="{left - 14}" y="{y + 15}" font-size="13" text-anchor="end">{esc(short_name(name))}</text>',
                  f'<rect x="{left}" y="{y + 3}" width="{span}" height="16" rx="8" class="track"/>',
                  f'<rect x="{left}" y="{y + 3}" width="{bar}" height="16" rx="8" fill="url(#bar)"/>',
-                 f'<text x="{width}" y="{y + 15}" font-size="13" font-weight="600" text-anchor="end">+{value:,}</text>']
-    return svg(width, top + step * len(rows) + 10, f"Stars gained on {date}", body)
+                 f'<text x="{width}" y="{y + 15}" font-size="13" font-weight="600" text-anchor="end">{esc(label)}</text>']
+    return svg(width, top + step * len(rows) + 10, f"{title} · {date}", body)
 
 
-def render_momentum_chart(boards, limit=8, days=7):
+def render_momentum_chart(boards, limit=HOME_ROWS, days=7):
     """Dot matrix of the projects that made the daily top list most often.
 
-    boards is a list of (date, Open Source/repos board text) from daily editions. A dot is
-    drawn only where that day's board lists the project, sized by its stars gained.
+    Each column is one available daily edition. Dot fill shows whether the project was listed.
     """
     recent = sorted({date: text for date, text in boards if text}.items())[-days:]
     if len(recent) < 2:
@@ -327,19 +340,19 @@ def render_momentum_chart(boards, limit=8, days=7):
     gains = {}
     for date, text in recent:
         for name, _, value in parse_rows(text):
-            amount = number(value)
-            if amount and amount > 0:
-                gains.setdefault(name, {})[date] = amount
+            gains.setdefault(name, {})[date] = number(value) or 0
     ranked = sorted(gains.items(), key=lambda item: (-len(item[1]), -sum(item[1].values()), item[0]))[:limit]
     if not ranked:
         return ""
-    width, left, right, top, step = 880, 300, 112, 92, 34
+    width, left, right, top, step = 720, 225, 100, 112, 32
     column = (width - left - right) / len(recent)
-    peak = max(max(values.values()) for _, values in ranked)
     first, last = recent[0][0], recent[-1][0]
-    body = ['<text x="0" y="24" font-size="18" font-weight="600">Staying power</text>',
-            f'<text x="0" y="46" font-size="12" class="muted">Stars gained on each day a project made the '
-            f'daily list · Data: {esc(first)} to {esc(last)}</text>',
+    body = ['<text x="0" y="24" font-size="19" font-weight="600">Most frequent projects in the daily Top 20</text>',
+            f'<text x="0" y="47" font-size="13" class="muted">Data: {esc(first)} to {esc(last)}</text>',
+            '<circle cx="7" cy="68" r="5" fill="url(#bar)"/>',
+            '<text x="19" y="72" font-size="13">Made the Top 20</text>',
+            '<circle cx="145" cy="68" r="5" class="ring"/>',
+            '<text x="157" y="72" font-size="13">Outside the Top 20</text>',
             f'<text x="{width}" y="{top - 22}" font-size="11" class="muted" text-anchor="end">Days listed</text>']
     for index, (date, _) in enumerate(recent):
         x = left + column * (index + 0.5)
@@ -351,11 +364,10 @@ def render_momentum_chart(boards, limit=8, days=7):
         for index, (date, _) in enumerate(recent):
             x = left + column * (index + 0.5)
             if date in values:
-                radius = 4 + 9 * (values[date] / peak) ** 0.5
-                body.append(f'<circle cx="{x:.1f}" cy="{y}" r="{radius:.1f}" fill="url(#bar)">'
-                            f'<title>{esc(name)} · {esc(date)} · +{values[date]:,}</title></circle>')
+                body.append(f'<circle cx="{x:.1f}" cy="{y}" r="5" fill="url(#bar)">'
+                            f'<title>{esc(name)} · {esc(date)} · Top 20</title></circle>')
             else:
-                body.append(f'<circle cx="{x:.1f}" cy="{y}" r="3" class="ring"/>')
+                body.append(f'<circle cx="{x:.1f}" cy="{y}" r="5" class="ring"/>')
         body.append(f'<text x="{width}" y="{y + 4}" font-size="13" font-weight="600" text-anchor="end">'
                     f'{len(values)} of {len(recent)}</text>')
     return svg(width, top + step * len(ranked) - 4, f"Daily list appearances, {first} to {last}", body)
@@ -404,8 +416,10 @@ def render_home(previews, links, site_link, editions=None, charts=None):
         lines.extend([f"## {group}", "", HOME_DEKS[group], ""])
         item = previews.get(group) or {}
         text = item.get("text") or ""
-        if group == "Open Source" and charts.get("rising"):
-            lines.extend([f'<img src="{esc(charts["rising"])}" alt="Bar chart of stars gained by the top projects" width="100%">', ""])
+        chart = charts.get({"Open Source": "rising", "Models": "models", "Apps": "apps"}[group])
+        if chart:
+            metric = "daily stars gained" if group == "Open Source" else "token usage"
+            lines.extend([f'<img src="{esc(chart)}" alt="Top {group.lower()} by {metric}" width="100%">', ""])
         if not text.strip():
             lines.extend(["_No ranking available yet._", ""])
             continue
@@ -434,7 +448,9 @@ def render_home(previews, links, site_link, editions=None, charts=None):
         if more:
             lines.extend([" · ".join(more), ""])
         if group == "Open Source" and charts.get("momentum"):
-            lines.extend([f'<img src="{esc(charts["momentum"])}" alt="Dot matrix of projects that made the daily list most often" width="100%">', ""])
+            lines.extend(["### Which projects keep making the daily Top 20?", "",
+                          "Each column is one daily edition. A filled dot means the project made the Top 20.",
+                          "", f'<img src="{esc(charts["momentum"])}" alt="Days each project appeared in the daily Top 20" width="100%">', ""])
 
     if editions or any(key in PERIOD_TITLES for key in links):
         lines.extend(["## Editions", ""])

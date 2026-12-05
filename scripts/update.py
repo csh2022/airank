@@ -15,7 +15,7 @@ from urllib.parse import quote, urlencode
 
 from presentation import (
     render_board as board, render_edition, render_home, render_index,
-    render_momentum_chart, render_rising_chart, render_standings,
+    render_momentum_chart, render_rising_chart, render_standings, render_usage_chart,
 )
 
 SITE = "https://airanks.app"
@@ -321,6 +321,10 @@ def homepage(root, usage_boards):
         "rising": render_rising_chart(*latest_projects) if latest_projects else "",
         "momentum": render_momentum_chart(daily_projects),
     }
+    for group in ("Models", "Apps"):
+        item = previews.get(group)
+        if item:
+            visualizations[group.lower()] = render_usage_chart(group, item["date"], item["text"])
     for name, graphic in visualizations.items():
         if graphic:
             path = f"assets/{name}.svg"

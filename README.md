@@ -18,7 +18,7 @@ Which open-source AI projects are taking off, and which models and apps people a
 
 AI projects gaining the most GitHub stars in the latest daily snapshot.
 
-<img src="assets/rising.svg" alt="Bar chart of stars gained by the top projects" width="100%">
+<img src="assets/rising.svg" alt="Top open source by daily stars gained" width="100%">
 
 <!-- board: Open Source/repos -->
 <sub>Rising today · Data: 2026-12-06</sub>
@@ -39,11 +39,17 @@ AI projects gaining the most GitHub stars in the latest daily snapshot.
 
 **[Read the full 2026-12-06 edition →](daily/2026/2026-12-06.md)** · [Rising this week](rankings/projects.md)
 
-<img src="assets/momentum.svg" alt="Dot matrix of projects that made the daily list most often" width="100%">
+### Which projects keep making the daily Top 20?
+
+Each column is one daily edition. A filled dot means the project made the Top 20.
+
+<img src="assets/momentum.svg" alt="Days each project appeared in the daily Top 20" width="100%">
 
 ## Models
 
 Models with the most token usage on OpenRouter.
+
+<img src="assets/models.svg" alt="Top models by token usage" width="100%">
 
 <!-- board: Models/usage -->
 <sub>Most used · Data: 2026-10-16</sub>
@@ -67,6 +73,8 @@ Models with the most token usage on OpenRouter.
 ## Apps
 
 Apps with the most token usage on OpenRouter.
+
+<img src="assets/apps.svg" alt="Top apps by token usage" width="100%">
 
 <!-- board: Apps/usage -->
 <sub>Most used · Data: 2026-10-16</sub>
