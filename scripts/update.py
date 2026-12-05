@@ -13,7 +13,10 @@ import subprocess
 import sys
 from urllib.parse import quote, urlencode
 
-from presentation import render_board as board, render_edition, render_home, render_index, render_standings
+from presentation import (
+    render_board as board, render_edition, render_home, render_index,
+    render_momentum_chart, render_rising_chart, render_standings,
+)
 
 SITE = "https://airanks.app"
 GROUPS = ("Open Source", "Models", "Apps")
@@ -268,12 +271,17 @@ def rated_standings(sections):
 
 
 def homepage(root, usage_boards):
-    links, editions = {}, {}
+    links, editions, latest_editions = {}, {}, {}
     for period in PERIODS:
         paths = sorted((root / period).glob("[0-9][0-9][0-9][0-9]/*.md"), reverse=True)
         editions[period] = paths
         if paths:
             links[period] = f"{period}/README.md"
+            latest_editions[period] = {
+                "path": paths[0].relative_to(root).as_posix(),
+                "id": paths[0].stem,
+                "sections": read_sections(paths[0]),
+            }
             entries = [(path.stem, path.relative_to(root / period).as_posix()) for path in paths]
             write(root, f"{period}/README.md", render_index(period, entries))
     if (root / "rankings/projects.md").exists():
@@ -287,8 +295,7 @@ def homepage(root, usage_boards):
 
     current = read_sections(root / "README.md")
     previews = {}
-    for group, key, path in (("Open Source", "repos", "/open-source"),
-                             ("Models", "usage", "/models"), ("Apps", "usage", "/apps")):
+    for group, key in (("Open Source", "repos"), ("Models", "usage"), ("Apps", "usage")):
         best = None
         for file in editions["daily"]:
             content = read_sections(file).get((group, key))
@@ -305,10 +312,22 @@ def homepage(root, usage_boards):
             best = (preserved[1], prior, None)
         if best:
             observed, content, archive = best
-            params = {} if group == "Open Source" else {"period": "day"}
-            previews[group] = {"date": observed, "text": content, "archive": archive,
-                               "full_url": inbound(path, "readme_" + path[1:], **params)}
-    write(root, "README.md", render_home(previews, links, inbound("/", "readme_hero")))
+            previews[group] = {"date": observed, "text": content, "archive": archive}
+    charts = {}
+    daily_projects = [(path.stem, read_sections(path).get(("Open Source", "repos")))
+                      for path in editions["daily"][:7]]
+    latest_projects = next(((date, content) for date, content in daily_projects if content), None)
+    visualizations = {
+        "rising": render_rising_chart(*latest_projects) if latest_projects else "",
+        "momentum": render_momentum_chart(daily_projects),
+    }
+    for name, graphic in visualizations.items():
+        if graphic:
+            path = f"assets/{name}.svg"
+            write(root, path, graphic)
+            charts[name] = path
+    write(root, "README.md", render_home(previews, links, inbound("/", "readme_hero"),
+                                        editions=latest_editions, charts=charts))
 
 
 def bounds(cadence, selected):

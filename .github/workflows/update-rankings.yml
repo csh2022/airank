@@ -53,7 +53,7 @@ jobs:
             exit "$status"
           fi
           printf 'source_status=%s\n' "$status" >> "$GITHUB_OUTPUT"
-          for path in README.md daily weekly monthly rankings; do
+          for path in README.md daily weekly monthly rankings assets; do
             if [[ -e "$path" ]] || [[ -n "$(git ls-files -- "$path")" ]]; then
               git add -A -- "$path"
             fi

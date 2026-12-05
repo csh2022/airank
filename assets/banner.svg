@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="AI Rank">
+  <title>AI Rank</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#151a3a"/>
+      <stop offset="1" stop-color="#0c2a3a"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="step" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="first" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#sky)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#dots)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glow)"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+    <text x="80" y="150" font-size="92" font-weight="800" fill="#ffffff" letter-spacing="-2">AI <tspan fill="url(#brand)">Rank</tspan></text>
+    <text x="84" y="200" font-size="26" fill="#c7d2fe">Open-source AI, models and apps, ranked.</text>
+    <g font-size="15" font-weight="600" fill="#e0e7ff">
+      <rect x="84" y="232" width="86" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="127" y="253" text-anchor="middle">Daily</text>
+      <rect x="182" y="232" width="100" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="232" y="253" text-anchor="middle">Weekly</text>
+      <rect x="294" y="232" width="108" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="348" y="253" text-anchor="middle">Monthly</text>
+    </g>
+  </g>
+
+  <!-- Podium: a brand mark, not data -->
+  <g transform="translate(860 64)">
+    <path d="M150 6 l9 18 20 3 -14.5 14 3.5 20 -18 -9.5 -18 9.5 3.5 -20 -14.5 -14 20 -3 z" fill="#fde68a"/>
+    <rect x="0" y="118" width="110" height="138" rx="10" fill="url(#step)"/>
+    <rect x="110" y="78" width="110" height="178" rx="10" fill="url(#first)"/>
+    <rect x="220" y="148" width="110" height="108" rx="10" fill="url(#step)" fill-opacity="0.8"/>
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" fill="#ffffff" text-anchor="middle">
+      <text x="165" y="140" font-size="44">1</text>
+      <text x="55" y="178" font-size="36" fill-opacity="0.85">2</text>
+      <text x="275" y="206" font-size="32" fill-opacity="0.75">3</text>
+    </g>
+  </g>
+</svg>
