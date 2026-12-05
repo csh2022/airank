@@ -2,7 +2,7 @@ name: Update AI Rank
 
 on:
   schedule:
-    - cron: '27 17 * * *'
+    - cron: '0 21 * * *'
   workflow_dispatch:
     inputs:
       date:
