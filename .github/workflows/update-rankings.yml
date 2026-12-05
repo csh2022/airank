@@ -1,0 +1,80 @@
+name: Update AI Rank
+
+on:
+  schedule:
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Optional edition date (YYYY-MM-DD)'
+        type: string
+      cadence:
+        description: 'Edition to recover when a date is supplied'
+        type: choice
+        options: [daily, weekly, monthly]
+        default: daily
+      preview:
+        description: 'Generate without pushing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: airank-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Generate and validate
+        id: generate
+        env:
+          EDITION_DATE: ${{ inputs.date }}
+          EDITION_CADENCE: ${{ inputs.cadence }}
+        shell: bash
+        run: |
+          set +e
+          if [[ -n "$EDITION_DATE" ]]; then
+            python3 scripts/update.py --cadence "$EDITION_CADENCE" --date "$EDITION_DATE"
+          else
+            python3 scripts/update.py
+          fi
+          status=$?
+          set -e
+          if (( status != 0 && status != 3 )); then
+            exit "$status"
+          fi
+          printf 'source_status=%s\n' "$status" >> "$GITHUB_OUTPUT"
+          for path in README.md daily weekly monthly rankings; do
+            if [[ -e "$path" ]] || [[ -n "$(git ls-files -- "$path")" ]]; then
+              git add -A -- "$path"
+            fi
+          done
+          git diff --cached --check
+          if [[ -n "$(git diff --cached --no-renames --diff-filter=D --name-only)" ]]; then
+            echo 'A public path would disappear.' >&2
+            exit 1
+          fi
+          git diff --cached --stat
+      - name: Publish
+        if: github.event_name != 'workflow_dispatch' || !inputs.preview
+        shell: bash
+        run: |
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update AI Rank editions'
+          git push origin HEAD:main
+      - name: Report source issues
+        if: steps.generate.outputs.source_status == '3'
+        run: |
+          echo 'Some source snapshots were unavailable. Valid editions remain published.' >&2
+          exit 1

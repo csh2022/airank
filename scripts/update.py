@@ -1,0 +1,389 @@
+#!/usr/bin/env python3
+"""Publish AI Rank's dated Markdown editions from its public APIs."""
+
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
+from functools import cache
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+from urllib.parse import quote, urlencode
+
+from presentation import render_board as board, render_edition, render_home, render_index
+
+SITE = "https://airanks.app"
+GROUPS = ("Open Source", "Models", "Apps")
+PERIODS = ("daily", "weekly", "monthly")
+MODEL_CATEGORIES = ("text", "image", "embeddings", "rerank", "video", "speech", "transcription", "batch")
+RATING_CATEGORIES = ("overall", "coding", "chinese", "math", "creative_writing", "instruction_following", "multi_turn")
+APP_CATEGORIES = ("all", "coding", "creative", "productivity", "entertainment")
+PROJECT_LIMIT = {"daily": 20, "weekly": 30, "monthly": 50}
+WARNINGS = []
+
+
+def url(path, **params):
+    return f"{SITE}{path}" + (f"?{urlencode(params)}" if params else "")
+
+
+def inbound(path, placement, **params):
+    return url(path, **params, utm_source="github", utm_medium="referral",
+               utm_campaign="airank", utm_content=placement)
+
+
+@cache
+def api(path, **params):
+    endpoint = url(f"/api/v1/{path}", **params)
+    try:
+        raw = subprocess.check_output(
+            ["curl", "--fail", "--silent", "--show-error", "--compressed",
+             "--max-time", "15", "--retry", "2", "--retry-max-time", "20", endpoint],
+            stderr=subprocess.DEVNULL,
+        )
+        return json.loads(raw)
+    except (subprocess.CalledProcessError, ValueError):
+        WARNINGS.append(f"Unavailable: {path}?{urlencode(params)}")
+        return {}
+
+
+def repo_link(name):
+    return inbound(f"/repo/{quote(name, safe='/')}", "project_detail")
+
+
+def usage(group, rows, start, end, period, *, category=None, sort=None):
+    params = {"period": period}
+    if category:
+        params["category"] = category
+    if sort:
+        params["sort"] = sort
+    title = "Rising" if sort == "trending" else "Most used"
+    if category and category not in ("all", "text"):
+        title += f" · {category.replace('_', ' ').title()}"
+    metric = ("Tokens", "tokens")
+    if group == "models" and category not in (None, "text", "batch"):
+        metric = ("Requests", "value")
+    return board(title, inbound(f"/{group}", f"{period}_{group}", **params), rows, "name",
+                 metric, 10 if sort == "trending" else 20,
+                 window=start if start == end else f"{start} to {end}")
+
+
+def daily(snapshot, include_secondary):
+    result = {group: {} for group in GROUPS}
+    for endpoint, title, name, field, label, size, path in (
+        ("repos", "Rising today", "repo", "star_1d", "Stars gained", 20, "/open-source"),
+        ("devs", "Developers", "User", "Contributions", "Contributions", 10, "/open-source/developers"),
+        ("bots", "Bots", "login", "contributions", "Contributions", 10, "/open-source/bots"),
+    ):
+        if not include_secondary and endpoint != "repos":
+            continue
+        rows = api(endpoint, date=snapshot, limit=size).get("data")
+        value = board(title, inbound(path, f"daily_{endpoint}"), rows, name, (label, field), size,
+                      detail=repo_link if endpoint == "repos" else None)
+        if value:
+            result["Open Source"][endpoint] = value
+    if include_secondary:
+        for location in ("countries", "cities"):
+            rows = api(f"locations/{location}", date=snapshot).get("data") or []
+            for field, title in (("total_repos", "Projects"), ("total_stars", "Stars"), ("total_devs", "Developers")):
+                link = inbound("/open-source", f"daily_{location}_{field}", tab="regions", region=location, metric=field)
+                ranked = sorted(rows, key=lambda row: row[field], reverse=True)
+                item = board(f"{location.title()} · {title}", link, ranked, "name", (title, field), 10)
+                if item:
+                    result["Open Source"][f"{location}-{field.replace('_', '-')}"] = item
+    ecosystem = api("insights", date=snapshot).get("ecosystem") or {}
+    for group, naming, field in (("Models", "models", "top"), ("Apps", "apps", "most_used")):
+        data = ecosystem.get(naming) or {}
+        if data.get("start_date") == data.get("end_date") == snapshot:
+            result[group]["usage"] = usage(naming, data.get(field), snapshot, snapshot, "day")
+    return result
+
+
+def period_boards(cadence, start, end, descriptions):
+    entries = api("insights", cadence=cadence, period=start).get("report") or {}
+    report = entries.get("en") or {}
+    if report.get("start") != start or report.get("end") != end:
+        return {}
+    rankings = entries.get("rankings") or {}
+    period = {"weekly": "week", "monthly": "month"}[cadence]
+    date_range = f"{start} to {end}"
+    projects = [dict(row, description=descriptions.get(row["repo"].lower(), ""))
+                for row in (rankings.get("repos") or [])]
+    project = board("Projects", inbound(f"/insights/{cadence}", cadence + "_projects", period=start),
+                    projects, "repo", ("Stars gained", "gain"), PROJECT_LIMIT[cadence],
+                    detail=repo_link, window=date_range)
+    result = {"Open Source": {"repos": project}} if project else {}
+    coverage = report.get("coverage") or {}
+    if project and coverage.get("observed") != coverage.get("days"):
+        result["Open Source"]["repos"] += f"\nSnapshot coverage: {coverage.get('observed')} of {coverage.get('days')} days.\n"
+    for group, naming, field in (("Models", "models", "top"), ("Apps", "apps", "most_used")):
+        ranked = rankings.get(naming) or {}
+        a, b = ranked.get("start_date"), ranked.get("end_date")
+        if a and b and ranked.get(field):
+            result[group] = {"usage": usage(naming, ranked[field], a, b, period)}
+    return result
+
+
+def edition_id(period, start):
+    if period == "weekly":
+        year, week, _ = date.fromisoformat(start).isocalendar()
+        return f"{year}-W{week:02}"
+    return start[:7] if period == "monthly" else start
+
+
+def write(root, path, content):
+    target = root / path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if not target.exists() or target.read_text() != content:
+        target.write_text(content)
+
+
+def read_sections(path):
+    if not path.exists():
+        return {}
+    return {(group, key): body for group, key, body in re.findall(
+        r"<!-- board: ([^/\n]+)/([\w-]+) -->\n(.*?)<!-- end board -->", path.read_text(), re.S)}
+
+
+def edition(root, period, start, changes):
+    identifier = edition_id(period, start)
+    path = Path(period) / identifier[:4] / f"{identifier}.md"
+    sections = read_sections(root / path)
+    sections.update({(group, key): body for group, boards in changes.items()
+                     for key, body in boards.items() if body})
+    if not sections:
+        return
+    write(root, path, render_edition(identifier, period, sections, inbound("/", period + "_footer")))
+
+
+def website_usage():
+    specs = [("Models", "models/openrouter", {"category": category})
+             for category in MODEL_CATEGORIES]
+    specs += [("Apps", "apps/openrouter", {"category": category, "sort": sort})
+              for category in APP_CATEGORIES for sort in ("popular", "trending")]
+    requests = [(period, group, endpoint, params) for period in ("day", "week", "month")
+                for group, endpoint, params in specs]
+
+    def load(request):
+        period, group, endpoint, params = request
+        data = api(endpoint, period=period, **params)
+        source = data.get("source") or {}
+        start, end, rows = source.get("start_date"), source.get("end_date"), data.get("entries")
+        if not start or not end or not rows:
+            return None
+        key = "-".join(params.values())
+        text = usage(group.lower(), rows, start, end, period, **params)
+        return group, period, key, start, end, text
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return [item for item in pool.map(load, requests) if item]
+
+
+def matching_site_usage(start, end, result, current, period):
+    for group, window, key, observed_start, observed_end, text in current:
+        if window == period and (observed_start, observed_end) == (start, end):
+            primary = (group == "Models" and key == "text") or (group == "Apps" and key == "all-popular")
+            result[group]["usage" if primary else key] = text
+
+
+def latest_usage(period="day"):
+    result = {}
+    for group, endpoint, path, extras in (
+        ("Models", "models/openrouter", "/models", {"category": "text"}),
+        ("Apps", "apps/openrouter", "/apps", {"sort": "popular", "category": "all"}),
+    ):
+        data = api(endpoint, period=period, **extras)
+        source = data.get("source") or {}
+        start, end = source.get("start_date"), source.get("end_date")
+        if start and end and data.get("entries"):
+            result[group] = (end, usage(path[1:], data["entries"], start, end, period, **extras))
+    return result
+
+
+def project_standings(root, snapshot):
+    path = "rankings/projects.md"
+    first = api("repos", date=snapshot, page=1, limit=200)
+    if not first.get("data"):
+        return {}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        batches = list(pool.map(lambda page: api("repos", date=snapshot, page=page, limit=200),
+                                range(2, first["pages"] + 1)))
+    rows = [row for batch in [first, *batches] for row in (batch.get("data") or [])]
+    if len({row["repo"] for row in rows}) != first["total"]:
+        WARNINGS.append(f"Incomplete project standings for {snapshot}")
+        return {}
+    sections = {}
+    for title, field, metric, limit in (("Rising this week", "star_7d", "Stars gained", 30),
+                                        ("Most stars", "stars", "Stars", 50)):
+        ranked = sorted((row for row in rows if row.get(field) is not None),
+                        key=lambda row: row[field], reverse=True)
+        sections[("Open Source", field.replace("_", "-"))] = board(
+            title, inbound("/open-source", "projects_" + field, sort=field), ranked, "repo",
+            (metric, field), limit, detail=repo_link, window=snapshot)
+    standings(root, path, "Open Source", sections)
+    return {row["repo"].lower(): row.get("description", "") for row in rows}
+
+
+def standings(root, path, group, sections):
+    lines = [f"# {group}", ""]
+    for (section, key), content in sections.items():
+        lines.extend([f"<!-- board: {section}/{key} -->", content.rstrip(), "<!-- end board -->", ""])
+    write(root, path, "\n".join(lines))
+
+
+def usage_standings(root, current):
+    for group in ("Models", "Apps"):
+        path = f"rankings/{group.lower()}.md"
+        sections = read_sections(root / path)
+        for board_group, window, key, _, _, text in current:
+            if group == board_group:
+                sections[(group, f"{window}-{key}")] = text
+        if group == "Models":
+            rated_standings(sections)
+        if sections:
+            standings(root, path, group, sections)
+
+
+def rated_standings(sections):
+    for category in RATING_CATEGORIES:
+        data = api("models", category=category)
+        dated = (data.get("source") or {}).get("publish_date")
+        if not dated:
+            continue
+        title = "Top rated" if category == "overall" else category.replace("_", " ").title()
+        entries = [dict(row, rating=round(row["rating"])) for row in (data.get("entries") or [])]
+        value = board(title, inbound("/models/top-rated", f"models_rated_{category}", category=category),
+                      entries, "name", ("Rating", "rating"), 20 if category == "overall" else 10, window=dated)
+        if value:
+            sections[("Models", "rated-" + category.replace("_", "-"))] = value
+
+
+def homepage(root, usage_boards):
+    links, editions = {}, {}
+    for period in PERIODS:
+        paths = sorted((root / period).glob("[0-9][0-9][0-9][0-9]/*.md"), reverse=True)
+        editions[period] = paths
+        if paths:
+            links[period] = f"{period}/README.md"
+            entries = [(path.stem, path.relative_to(root / period).as_posix()) for path in paths]
+            write(root, f"{period}/README.md", render_index(period, entries))
+    if (root / "rankings/projects.md").exists():
+        links["projects"] = "rankings/projects.md"
+    if (root / "rankings/models.md").exists():
+        links["models"] = "rankings/models.md"
+    if (root / "rankings/apps.md").exists():
+        links["apps"] = "rankings/apps.md"
+    if (root / "docs/methodology.md").exists():
+        links["methodology"] = "docs/methodology.md"
+
+    current = read_sections(root / "README.md")
+    previews = {}
+    for group, key, path in (("Open Source", "repos", "/open-source"),
+                             ("Models", "usage", "/models"), ("Apps", "usage", "/apps")):
+        best = None
+        for file in editions["daily"]:
+            content = read_sections(file).get((group, key))
+            if content:
+                best = (file.stem, content, file.relative_to(root).as_posix())
+                break
+        if group in usage_boards:
+            observed, content = usage_boards[group]
+            if not best or observed > best[0]:
+                best = (observed, content, None)
+        prior = current.get((group, key), "")
+        preserved = re.search(r"Data: (\d{4}-\d{2}-\d{2})", prior)
+        if preserved and (not best or preserved[1] > best[0]):
+            best = (preserved[1], prior, None)
+        if best:
+            observed, content, archive = best
+            params = {} if group == "Open Source" else {"period": "day"}
+            previews[group] = {"date": observed, "text": content, "archive": archive,
+                               "full_url": inbound(path, "readme_" + path[1:], **params)}
+    write(root, "README.md", render_home(previews, links, inbound("/", "readme_hero")))
+
+
+def bounds(cadence, selected):
+    if cadence == "weekly":
+        begin = selected - timedelta(days=selected.weekday())
+        return begin, begin + timedelta(days=6)
+    begin = selected.replace(day=1)
+    return begin, (begin.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=Path("."))
+    parser.add_argument("--date", type=date.fromisoformat, help="Recover the edition containing this date")
+    parser.add_argument("--cadence", choices=PERIODS, default="daily")
+    parser.add_argument("--sample", action="store_true", help="Generate only the home and one daily sample")
+    args = parser.parse_args()
+    if args.cadence != "daily":
+        if not args.date or args.sample:
+            parser.error("--cadence weekly or monthly requires --date")
+        start, end = (day.isoformat() for day in bounds(args.cadence, args.date))
+        changes = period_boards(args.cadence, start, end, {})
+        if not changes:
+            raise SystemExit("No published report for the requested period")
+        edition(args.output, args.cadence, start, changes)
+        homepage(args.output, {})
+        return 0
+    snapshots = api("snapshots")
+    if not isinstance(snapshots, list) or not snapshots:
+        raise SystemExit("No published snapshot index available")
+    dates = sorted({date.fromisoformat(row["Date"]).isoformat() for row in snapshots}, reverse=True)
+    if args.date and args.date.isoformat() not in dates:
+        raise SystemExit("No published snapshot for the requested date")
+    target_dates = [args.date.isoformat()] if args.date else dates[:1 if args.sample else 7]
+    latest = latest_usage()
+    current = website_usage() if not args.sample and not args.date else []
+    for snapshot in target_dates:
+        if not args.sample and not args.date and snapshot != dates[0]:
+            existing = read_sections(args.output / "daily" / snapshot[:4] / f"{snapshot}.md")
+            if all((group, key) in existing for group, key in
+                   (("Open Source", "repos"), ("Open Source", "devs"), ("Open Source", "bots"),
+                    ("Models", "usage"), ("Apps", "usage"))):
+                continue
+        changes = daily(snapshot, include_secondary=True)
+        for group, (day, content) in latest.items():
+            if day == snapshot:
+                changes[group]["usage"] = content
+        if not args.sample and snapshot == dates[0]:
+            matching_site_usage(snapshot, snapshot, changes, current, "day")
+        edition(args.output, "daily", snapshot, changes)
+    if not args.sample and not args.date:
+        usage_standings(args.output, current)
+        descriptions = project_standings(args.output, dates[0])
+        for cadence in ("weekly", "monthly"):
+            frequency = "week" if cadence == "weekly" else "month"
+            listed = api("insights", cadence=cadence, limit=3).get("data") or []
+            for item in listed:
+                en = item["en"]
+                start, end = en["start"], en["end"]
+                changes = period_boards(cadence, start, end, descriptions)
+                for group in GROUPS:
+                    changes.setdefault(group, {})
+                matching_site_usage(start, end, changes, current, frequency)
+                edition(args.output, cadence, start, changes)
+            latest_date = date.fromisoformat(dates[0])
+            today_in_period = (latest_date - timedelta(days=latest_date.weekday()) if cadence == "weekly"
+                               else latest_date.replace(day=1))
+            last_closed = today_in_period - timedelta(days=1)
+            expected = (last_closed - timedelta(days=last_closed.weekday()) if cadence == "weekly"
+                        else last_closed.replace(day=1))
+            if (latest_date - last_closed).days > 2 and not any(item["en"]["start"] == expected.isoformat() for item in listed):
+                WARNINGS.append(f"No {cadence} report for the period starting {expected}")
+    if args.date and not (args.output / "daily" / args.date.isoformat()[:4] / f"{args.date}.md").exists():
+        raise SystemExit("No ranking data was available for the requested date")
+    if not args.sample and not args.date:
+        for group, key in (("Models", "models"), ("Apps", "apps")):
+            if group not in latest or (date.fromisoformat(dates[0]) - date.fromisoformat(latest[group][0])).days > 2:
+                WARNINGS.append(f"No recent daily snapshot for {key} as of {dates[0]}")
+    homepage(args.output, latest)
+    for warning in WARNINGS:
+        print(warning, file=sys.stderr)
+    return 3 if WARNINGS else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
