@@ -1,7 +1,9 @@
 # AI Rank Daily
 
-**[Latest edition: 2026-12-05](2026/2026-12-05.md)** · [AI Rank home](../README.md)
+<sub>[AI Rank home](../README.md)</sub>
+
+**Latest edition:** [2026-12-06](2026/2026-12-06.md)
 
 ## 2026
 
-- [2026-12-05](2026/2026-12-05.md)
+**December** · [6](2026/2026-12-06.md) · [5](2026/2026-12-05.md)

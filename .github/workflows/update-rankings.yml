@@ -2,7 +2,7 @@ name: Update AI Rank
 
 on:
   schedule:
-    - cron: '37 1 * * *'
+    - cron: '27 17 * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -43,9 +43,9 @@ jobs:
         run: |
           set +e
           if [[ -n "$EDITION_DATE" ]]; then
-            python3 scripts/update.py --cadence "$EDITION_CADENCE" --date "$EDITION_DATE"
+            python3 -B scripts/update.py --cadence "$EDITION_CADENCE" --date "$EDITION_DATE"
           else
-            python3 scripts/update.py
+            python3 -B scripts/update.py
           fi
           status=$?
           set -e
@@ -69,6 +69,7 @@ jobs:
         shell: bash
         run: |
           if git diff --cached --quiet; then
+            echo 'No ranking changes to publish.'
             exit 0
           fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update AI Rank editions'

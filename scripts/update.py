@@ -6,13 +6,14 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from functools import cache
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
 import sys
 from urllib.parse import quote, urlencode
 
-from presentation import render_board as board, render_edition, render_home, render_index
+from presentation import render_board as board, render_edition, render_home, render_index, render_standings
 
 SITE = "https://airanks.app"
 GROUPS = ("Open Source", "Models", "Apps")
@@ -22,6 +23,7 @@ RATING_CATEGORIES = ("overall", "coding", "chinese", "math", "creative_writing",
 APP_CATEGORIES = ("all", "coding", "creative", "productivity", "entertainment")
 PROJECT_LIMIT = {"daily": 20, "weekly": 30, "monthly": 50}
 WARNINGS = []
+STALE = []
 
 
 def url(path, **params):
@@ -73,8 +75,8 @@ def daily(snapshot, include_secondary):
     result = {group: {} for group in GROUPS}
     for endpoint, title, name, field, label, size, path in (
         ("repos", "Rising today", "repo", "star_1d", "Stars gained", 20, "/open-source"),
-        ("devs", "Developers", "User", "Contributions", "Contributions", 10, "/open-source/developers"),
-        ("bots", "Bots", "login", "contributions", "Contributions", 10, "/open-source/bots"),
+        ("devs", "Developers", "User", "Weighted contributions", "Weighted contributions", 10, "/open-source/developers"),
+        ("bots", "Bots", "login", "weighted_contributions", "Weighted contributions", 10, "/open-source/bots"),
     ):
         if not include_secondary and endpoint != "repos":
             continue
@@ -201,18 +203,27 @@ def latest_usage(period="day"):
     return result
 
 
-def project_standings(root, snapshot):
-    path = "rankings/projects.md"
+def project_rows(snapshot):
     first = api("repos", date=snapshot, page=1, limit=200)
     if not first.get("data"):
-        return {}
+        return []
     with ThreadPoolExecutor(max_workers=4) as pool:
         batches = list(pool.map(lambda page: api("repos", date=snapshot, page=page, limit=200),
                                 range(2, first["pages"] + 1)))
     rows = [row for batch in [first, *batches] for row in (batch.get("data") or [])]
     if len({row["repo"] for row in rows}) != first["total"]:
         WARNINGS.append(f"Incomplete project standings for {snapshot}")
-        return {}
+        return []
+    return rows
+
+
+def project_descriptions(rows):
+    return {row["repo"].lower(): row.get("description", "") for row in rows}
+
+
+def project_standings(root, snapshot, rows):
+    if not rows:
+        return
     sections = {}
     for title, field, metric, limit in (("Rising this week", "star_7d", "Stars gained", 30),
                                         ("Most stars", "stars", "Stars", 50)):
@@ -221,15 +232,12 @@ def project_standings(root, snapshot):
         sections[("Open Source", field.replace("_", "-"))] = board(
             title, inbound("/open-source", "projects_" + field, sort=field), ranked, "repo",
             (metric, field), limit, detail=repo_link, window=snapshot)
-    standings(root, path, "Open Source", sections)
-    return {row["repo"].lower(): row.get("description", "") for row in rows}
+    standings(root, "rankings/projects.md", "Open Source", sections)
 
 
 def standings(root, path, group, sections):
-    lines = [f"# {group}", ""]
-    for (section, key), content in sections.items():
-        lines.extend([f"<!-- board: {section}/{key} -->", content.rstrip(), "<!-- end board -->", ""])
-    write(root, path, "\n".join(lines))
+    placement = f"{Path(path).stem}_standings"
+    write(root, path, render_standings(group, sections, inbound("/", placement)))
 
 
 def usage_standings(root, current):
@@ -311,6 +319,13 @@ def bounds(cadence, selected):
     return begin, (begin.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
 
 
+def report_status():
+    prefix = "::warning::" if "GITHUB_ACTIONS" in os.environ else "Warning: "
+    for warning in STALE + WARNINGS:
+        print(prefix + warning, file=sys.stderr)
+    return 3 if WARNINGS else 0
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("."))
@@ -322,12 +337,16 @@ def main():
         if not args.date or args.sample:
             parser.error("--cadence weekly or monthly requires --date")
         start, end = (day.isoformat() for day in bounds(args.cadence, args.date))
-        changes = period_boards(args.cadence, start, end, {})
+        snapshots = api("snapshots")
+        if not isinstance(snapshots, list) or not snapshots:
+            raise SystemExit("No published snapshot index available")
+        latest_snapshot = max(row["Date"] for row in snapshots)
+        changes = period_boards(args.cadence, start, end, project_descriptions(project_rows(latest_snapshot)))
         if not changes:
             raise SystemExit("No published report for the requested period")
         edition(args.output, args.cadence, start, changes)
         homepage(args.output, {})
-        return 0
+        return report_status()
     snapshots = api("snapshots")
     if not isinstance(snapshots, list) or not snapshots:
         raise SystemExit("No published snapshot index available")
@@ -353,7 +372,9 @@ def main():
         edition(args.output, "daily", snapshot, changes)
     if not args.sample and not args.date:
         usage_standings(args.output, current)
-        descriptions = project_standings(args.output, dates[0])
+        rows = project_rows(dates[0])
+        project_standings(args.output, dates[0], rows)
+        descriptions = project_descriptions(rows)
         for cadence in ("weekly", "monthly"):
             frequency = "week" if cadence == "weekly" else "month"
             listed = api("insights", cadence=cadence, limit=3).get("data") or []
@@ -372,17 +393,15 @@ def main():
             expected = (last_closed - timedelta(days=last_closed.weekday()) if cadence == "weekly"
                         else last_closed.replace(day=1))
             if (latest_date - last_closed).days > 2 and not any(item["en"]["start"] == expected.isoformat() for item in listed):
-                WARNINGS.append(f"No {cadence} report for the period starting {expected}")
+                STALE.append(f"No {cadence} report for the period starting {expected}")
     if args.date and not (args.output / "daily" / args.date.isoformat()[:4] / f"{args.date}.md").exists():
         raise SystemExit("No ranking data was available for the requested date")
     if not args.sample and not args.date:
         for group, key in (("Models", "models"), ("Apps", "apps")):
             if group not in latest or (date.fromisoformat(dates[0]) - date.fromisoformat(latest[group][0])).days > 2:
-                WARNINGS.append(f"No recent daily snapshot for {key} as of {dates[0]}")
+                STALE.append(f"No recent daily snapshot for {key} as of {dates[0]}")
     homepage(args.output, latest)
-    for warning in WARNINGS:
-        print(warning, file=sys.stderr)
-    return 3 if WARNINGS else 0
+    return report_status()
 
 
 if __name__ == "__main__":
