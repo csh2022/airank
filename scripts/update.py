@@ -80,7 +80,7 @@ def daily(snapshot, include_secondary):
             continue
         rows = api(endpoint, date=snapshot, limit=size).get("data")
         value = board(title, inbound(path, f"daily_{endpoint}"), rows, name, (label, field), size,
-                      detail=repo_link if endpoint == "repos" else None)
+                      detail=repo_link if endpoint == "repos" else None, window=snapshot)
         if value:
             result["Open Source"][endpoint] = value
     if include_secondary:

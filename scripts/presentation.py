@@ -79,9 +79,10 @@ def render_board(title, link, rows, name, metric, limit, detail=None, window=Non
     for row in (rows or [])[:limit]:
         label = row.get(name)
         value = row.get(metric[1])
-        if not isinstance(label, str) or not label.strip() or value is None or label in seen:
+        identity = row.get("app_id", row.get("model_id", label))
+        if not isinstance(label, str) or not label.strip() or value is None or identity in seen:
             raise ValueError(f"Invalid or duplicate ranking row for {name}")
-        seen.add(label)
+        seen.add(identity)
         entry = f"**[{cell(label)}]({detail(label)})**" if detail else f"**{cell(label)}**"
         entry = "<br>".join([entry, *describe(row)])
         lines.append(f"| {len(seen)} | {entry} | {figure(value, metric[1])} |")
