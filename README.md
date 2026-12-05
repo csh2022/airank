@@ -6,7 +6,7 @@ Rising open-source AI projects and the most-used AI models and apps.
 
 **[Explore live rankings on airanks.app →](https://airanks.app/?utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=readme_hero)**
 
-Editions: [Daily](daily/README.md)
+Editions: [Daily](daily/README.md) · [Weekly](weekly/README.md) · [Monthly](monthly/README.md)<br>Current standings: [Projects](rankings/projects.md) · [Models](rankings/models.md) · [Apps](rankings/apps.md)
 
 </div>
 
