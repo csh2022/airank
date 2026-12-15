@@ -52,23 +52,23 @@ Models with the most token usage on OpenRouter.
 <img src="assets/models.svg" alt="Top models by token usage" width="100%">
 
 <!-- board: Models/usage -->
-<sub>Most used · Data: 2026-12-13</sub>
+<sub>Most used · Data: 2026-12-14</sub>
 
 | # | Model | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash 1017 (TEE) | 11.2T |
-| 2 | <img src="assets/board-icons/model-87f27e56b3c4d3b491ed.svg" width="24" height="24" align="absmiddle" alt=""> Muse Ember 1.1 (free) | 3.42T |
-| 3 | <img src="assets/board-icons/model-431537de37e547e15ce3.svg" width="24" height="24" align="absmiddle" alt=""> GLM 5.3 Flash (TEE) | 1.47T |
-| 4 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash (batch) | 1.42T |
-| 5 | <img src="assets/board-icons/model-d629f9331b86ca9c41c1.svg" width="24" height="24" align="absmiddle" alt=""> Claude Opus 5.5 (batch) | 868B |
-| 6 | <img src="assets/board-icons/model-b7cf8de53805fd322044.svg" width="24" height="24" align="absmiddle" alt=""> Kimi K3.1 Pro (batch) | 803B |
-| 7 | <img src="assets/board-icons/model-9bc542aa3bda1ddee9f4.svg" width="24" height="24" align="absmiddle" alt=""> GPT-6 Luna (batch) | 650B |
-| 8 | <img src="assets/board-icons/model-fe104e086d7fd36a43a6.svg" width="24" height="24" align="absmiddle" alt=""> Hy4 flash | 451B |
-| 9 | <img src="assets/board-icons/model-87f27e56b3c4d3b491ed.svg" width="24" height="24" align="absmiddle" alt=""> Muse Spark 1.3 Contributor | 431B |
-| 10 | <img src="assets/board-icons/model-f442bd15c0c4576b6bec.svg" width="24" height="24" align="absmiddle" alt=""> Nemotron 3 Ultra (free) | 427B |
+| 1 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash 1017 (TEE) | 12.7T |
+| 2 | <img src="assets/board-icons/model-87f27e56b3c4d3b491ed.svg" width="24" height="24" align="absmiddle" alt=""> Muse Ember 1.1 (free) | 3.32T |
+| 3 | <img src="assets/board-icons/model-431537de37e547e15ce3.svg" width="24" height="24" align="absmiddle" alt=""> GLM 5.3 Flash (TEE) | 1.75T |
+| 4 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash (batch) | 1.57T |
+| 5 | <img src="assets/board-icons/model-d629f9331b86ca9c41c1.svg" width="24" height="24" align="absmiddle" alt=""> Claude Opus 5.5 (batch) | 871B |
+| 6 | <img src="assets/board-icons/model-9bc542aa3bda1ddee9f4.svg" width="24" height="24" align="absmiddle" alt=""> GPT-6 Luna (batch) | 768B |
+| 7 | <img src="assets/board-icons/model-fe104e086d7fd36a43a6.svg" width="24" height="24" align="absmiddle" alt=""> Hy4 flash | 701B |
+| 8 | <img src="assets/board-icons/model-f442bd15c0c4576b6bec.svg" width="24" height="24" align="absmiddle" alt=""> Nemotron 3 Ultra (free) | 464B |
+| 9 | <img src="assets/board-icons/model-b7cf8de53805fd322044.svg" width="24" height="24" align="absmiddle" alt=""> Kimi K3.1 Pro (batch) | 439B |
+| 10 | <img src="assets/board-icons/model-87f27e56b3c4d3b491ed.svg" width="24" height="24" align="absmiddle" alt=""> Muse Spark 1.3 Contributor | 391B |
 <!-- end board -->
 
-**[Read the full 2026-12-13 edition →](daily/2026/2026-12-13.md)** · [All models standings](rankings/models.md)
+**[Read the full 2026-12-14 edition →](daily/2026/2026-12-14.md)** · [All models standings](rankings/models.md)
 
 ## Apps
 
@@ -77,23 +77,23 @@ Apps with the most token usage on OpenRouter.
 <img src="assets/apps.svg" alt="Top apps by token usage" width="100%">
 
 <!-- board: Apps/usage -->
-<sub>Most used · Data: 2026-12-12</sub>
+<sub>Most used · Data: 2026-12-13</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 2.91T |
-| 2 | <img src="assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.62T |
-| 3 | <img src="assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.13T |
-| 4 | <img src="assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 837B |
-| 5 | <img src="assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 812B |
-| 6 | <img src="assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 402B |
-| 7 | <img src="assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 354B |
-| 8 | <img src="assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 239B |
-| 9 | <img src="assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 233B |
-| 10 | <img src="assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 141B |
+| 1 | <img src="assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 2.86T |
+| 2 | <img src="assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.69T |
+| 3 | <img src="assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.23T |
+| 4 | <img src="assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 797B |
+| 5 | <img src="assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 633B |
+| 6 | <img src="assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 362B |
+| 7 | <img src="assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 350B |
+| 8 | <img src="assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 234B |
+| 9 | <img src="assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 227B |
+| 10 | <img src="assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 156B |
 <!-- end board -->
 
-**[Read the full 2026-12-12 edition →](daily/2026/2026-12-12.md)** · [All apps standings](rankings/apps.md)
+**[Read the full 2026-12-13 edition →](daily/2026/2026-12-13.md)** · [All apps standings](rankings/apps.md)
 
 ## Editions
 
