@@ -9,30 +9,30 @@
 <!-- board: Apps/day-all-popular -->
 ### Most used
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=all&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=all&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 2.86T |
-| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.69T |
-| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.23T |
-| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 797B |
-| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 633B |
-| 6 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 362B |
-| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 350B |
-| 8 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 234B |
-| 9 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 227B |
-| 10 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 156B |
-| 11 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 153B |
-| 12 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 145B |
-| 13 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 114B |
-| 14 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 88.1B |
-| 15 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 72.9B |
-| 16 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 68.5B |
-| 17 | <img src="../assets/board-icons/app-8b7eaefc13212d992221.svg" width="24" height="24" align="absmiddle" alt=""> **Celestix** | 67.4B |
-| 18 | <img src="../assets/board-icons/app-c8c79710b557c7f212be.svg" width="24" height="24" align="absmiddle" alt=""> **Orbio** | 62.8B |
-| 19 | <img src="../assets/board-icons/app-37712862fa3e51186fc0.svg" width="24" height="24" align="absmiddle" alt=""> **Project Babel Zig Olympics VI** | 61B |
-| 20 | <img src="../assets/board-icons/app-323dc0ce1338c5601873.svg" width="24" height="24" align="absmiddle" alt=""> **Freebuff**<br>Powerful coding models, funded by ads | 53.7B |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 3.12T |
+| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 2.02T |
+| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.75T |
+| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 993B |
+| 5 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 649B |
+| 6 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 570B |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 466B |
+| 8 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 437B |
+| 9 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 410B |
+| 10 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 262B |
+| 11 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 177B |
+| 12 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 142B |
+| 13 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 140B |
+| 14 | <img src="../assets/board-icons/app-9da5e63d77afac047e73.svg" width="24" height="24" align="absmiddle" alt=""> **Project Babel Pillar C Differential Forge** | 115B |
+| 15 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 91.1B |
+| 16 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 83.5B |
+| 17 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 72.6B |
+| 18 | <img src="../assets/board-icons/app-56f1ef95842b3262d9d2.svg" width="24" height="24" align="absmiddle" alt=""> **Descript**<br>AI Video &amp; Podcast Editor | 67.3B |
+| 19 | <img src="../assets/board-icons/app-c8c79710b557c7f212be.svg" width="24" height="24" align="absmiddle" alt=""> **Orbio** | 63.2B |
+| 20 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 55.5B |
 <!-- end board -->
 
 <a id="apps-day-all-trending"></a>
@@ -40,20 +40,20 @@
 <!-- board: Apps/day-all-trending -->
 ### Rising
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=all&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=all&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 156B |
-| 2 | <img src="../assets/board-icons/app-8b7eaefc13212d992221.svg" width="24" height="24" align="absmiddle" alt=""> **Celestix** | 67.4B |
-| 3 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 2.86T |
-| 4 | <img src="../assets/board-icons/app-37712862fa3e51186fc0.svg" width="24" height="24" align="absmiddle" alt=""> **Project Babel Zig Olympics VI** | 61B |
-| 5 | <img src="../assets/board-icons/app-850a02b19dae10c24e28.svg" width="24" height="24" align="absmiddle" alt=""> **Brummstadt support** | 34.9B |
-| 6 | <img src="../assets/board-icons/app-fe6b687aae6241509490.svg" width="24" height="24" align="absmiddle" alt=""> **Perch AI** | 20.8B |
-| 7 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 145B |
-| 8 | <img src="../assets/board-icons/app-e01ea00e4ce3ca5dde68.svg" width="24" height="24" align="absmiddle" alt=""> **Sekai Agent** | 45.7B |
-| 9 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 68.5B |
-| 10 | <img src="../assets/board-icons/app-67a06efd38179376950f.svg" width="24" height="24" align="absmiddle" alt=""> **Ogilvy AI Worker** | 28.1B |
+| 1 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.75T |
+| 2 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 437B |
+| 3 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 649B |
+| 4 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 2.02T |
+| 5 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 3.12T |
+| 6 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 993B |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 466B |
+| 8 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 140B |
+| 9 | <img src="../assets/board-icons/app-9da5e63d77afac047e73.svg" width="24" height="24" align="absmiddle" alt=""> **Project Babel Pillar C Differential Forge** | 115B |
+| 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 177B |
 <!-- end board -->
 
 <a id="apps-day-coding-popular"></a>
@@ -61,30 +61,30 @@
 <!-- board: Apps/day-coding-popular -->
 ### Most used · Coding
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=coding&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=coding&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 2.86T |
-| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.69T |
-| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.23T |
-| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 797B |
-| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 633B |
-| 6 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 350B |
-| 7 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 234B |
-| 8 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 227B |
-| 9 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 156B |
-| 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 153B |
-| 11 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 114B |
-| 12 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 47.6B |
-| 13 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 38.8B |
-| 14 | <img src="../assets/board-icons/app-d1188ad5e997f657d6b6.svg" width="24" height="24" align="absmiddle" alt=""> **Cursor** | 37.4B |
-| 15 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 37.1B |
-| 16 | <img src="../assets/board-icons/app-b50f07ae1d6564dfb4e4.svg" width="24" height="24" align="absmiddle" alt=""> **Zed Editor**<br>AI code editor designed for high-performance collaboration | 26.5B |
-| 17 | <img src="../assets/board-icons/app-e2939478ac836ecd2af2.svg" width="24" height="24" align="absmiddle" alt=""> **GDevelop**<br>AI assisted game engine. | 23.6B |
-| 18 | <img src="../assets/board-icons/app-fe6b687aae6241509490.svg" width="24" height="24" align="absmiddle" alt=""> **Perch AI** | 20.8B |
-| 19 | <img src="../assets/board-icons/app-128d1c25c45328bb59ff.svg" width="24" height="24" align="absmiddle" alt=""> **Paperclip** | 19.1B |
-| 20 | <img src="../assets/board-icons/app-aca5c1a4ae07418965b5.svg" width="24" height="24" align="absmiddle" alt=""> **Aura**<br>AI for game developers. Aura builds, tests, and verifies. Trusted by thousands of game studios, from AAA to indie developers. | 14.3B |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 3.12T |
+| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 2.02T |
+| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.75T |
+| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 993B |
+| 5 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 649B |
+| 6 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 570B |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 466B |
+| 8 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 437B |
+| 9 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 262B |
+| 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 177B |
+| 11 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 91.1B |
+| 12 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 55.5B |
+| 13 | <img src="../assets/board-icons/app-d1188ad5e997f657d6b6.svg" width="24" height="24" align="absmiddle" alt=""> **Cursor** | 46.7B |
+| 14 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 38.8B |
+| 15 | <img src="../assets/board-icons/app-b50f07ae1d6564dfb4e4.svg" width="24" height="24" align="absmiddle" alt=""> **Zed Editor**<br>AI code editor designed for high-performance collaboration | 33.5B |
+| 16 | <img src="../assets/board-icons/app-aca5c1a4ae07418965b5.svg" width="24" height="24" align="absmiddle" alt=""> **Aura**<br>AI for game developers. Aura builds, tests, and verifies. Trusted by thousands of game studios, from AAA to indie developers. | 29.8B |
+| 17 | <img src="../assets/board-icons/app-0ee810b220aa27d3229d.svg" width="24" height="24" align="absmiddle" alt=""> **DXAP - Agentic Trading Protocol** | 26B |
+| 18 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 25.4B |
+| 19 | <img src="../assets/board-icons/app-e2939478ac836ecd2af2.svg" width="24" height="24" align="absmiddle" alt=""> **GDevelop**<br>AI assisted game engine. | 23.6B |
+| 20 | <img src="../assets/board-icons/app-fe6b687aae6241509490.svg" width="24" height="24" align="absmiddle" alt=""> **Perch AI** | 20.3B |
 <!-- end board -->
 
 <a id="apps-day-coding-trending"></a>
@@ -92,20 +92,20 @@
 <!-- board: Apps/day-coding-trending -->
 ### Rising · Coding
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=coding&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=coding&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 156B |
-| 2 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 2.86T |
-| 3 | <img src="../assets/board-icons/app-fe6b687aae6241509490.svg" width="24" height="24" align="absmiddle" alt=""> **Perch AI** | 20.8B |
-| 4 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 153B |
-| 5 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 38.8B |
-| 6 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 37.1B |
-| 7 | <img src="../assets/board-icons/app-d65802e61a5224c721d4.svg" width="24" height="24" align="absmiddle" alt=""> **Crush**<br>Glamorous command-line interface | 9.79B |
-| 8 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 7.58B |
-| 9 | <img src="../assets/board-icons/app-fce33713892ecaeda701.svg" width="24" height="24" align="absmiddle" alt=""> **Qwen Code**<br>Powerful command-line AI workflow tool | 6.47B |
-| 10 | <img src="../assets/board-icons/app-966db4f26046facdc447.svg" width="24" height="24" align="absmiddle" alt=""> **Codewhale** | 2.17B |
+| 1 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.75T |
+| 2 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 437B |
+| 3 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 649B |
+| 4 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 2.02T |
+| 5 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 3.12T |
+| 6 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 993B |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 466B |
+| 8 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 177B |
+| 9 | <img src="../assets/board-icons/app-0ee810b220aa27d3229d.svg" width="24" height="24" align="absmiddle" alt=""> **DXAP - Agentic Trading Protocol** | 26B |
+| 10 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 262B |
 <!-- end board -->
 
 <a id="apps-day-creative-popular"></a>
@@ -159,30 +159,30 @@
 <!-- board: Apps/day-productivity-popular -->
 ### Most used · Productivity
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=productivity&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=productivity&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.69T |
-| 2 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 234B |
-| 3 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 88.1B |
-| 4 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 38.5B |
-| 5 | <img src="../assets/board-icons/app-a08bdfc7c297f65587fd.svg" width="24" height="24" align="absmiddle" alt=""> **Open WebUI**<br>Open WebUI is a self-hosted AI platform providing a chat interface for Large Language Models. | 27.5B |
-| 6 | <img src="../assets/board-icons/app-3fd33060c7597a0ea3eb.svg" width="24" height="24" align="absmiddle" alt=""> **Mira is the leading AI agent inside Telegram**<br>Mira is a Telegram-native AI assistant. | 27.1B |
-| 7 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 21B |
-| 8 | <img src="../assets/board-icons/app-892fc9ff37cbb4887303.svg" width="24" height="24" align="absmiddle" alt=""> **Chatbox AI**<br>On-device AI copilot | 16.6B |
-| 9 | <img src="../assets/board-icons/app-6745be8b9c4f00156ae8.svg" width="24" height="24" align="absmiddle" alt=""> **Perisclaw** | 14.1B |
-| 10 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 7.58B |
-| 11 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 5.57B |
-| 12 | <img src="../assets/board-icons/app-3be989b3fa1701b96b1e.svg" width="24" height="24" align="absmiddle" alt=""> **extra.email**<br>A delightful inbox designed around your life | 4.63B |
-| 13 | <img src="../assets/board-icons/app-14c49a50c1c639110884.svg" width="24" height="24" align="absmiddle" alt=""> **Shogo** | 4.52B |
-| 14 | <img src="../assets/board-icons/app-a32dfa48be1024462f10.svg" width="24" height="24" align="absmiddle" alt=""> **LibreChat**<br>Feature-rich, open-source ChatGPT clone | 3.15B |
-| 15 | <img src="../assets/board-icons/app-9864649f22a6fd2c0fa9.svg" width="24" height="24" align="absmiddle" alt=""> **Letaido** | 2.94B |
-| 16 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 2.81B |
-| 17 | <img src="../assets/board-icons/app-23e627c95ebc4b663fee.svg" width="24" height="24" align="absmiddle" alt=""> **Ante** | 2.68B |
-| 18 | <img src="../assets/board-icons/app-f09178c365cadb8c3e84.svg" width="24" height="24" align="absmiddle" alt=""> **nanobot**<br>Ultra-lightweight personal AI agent | 2.62B |
-| 19 | <img src="../assets/board-icons/app-f5c019844519d9f1f779.svg" width="24" height="24" align="absmiddle" alt=""> **Dify.AI**<br>Effortlessly manage autonomous agents and workflows. | 2.54B |
-| 20 | <img src="../assets/board-icons/app-b1478a26d1d5db93ada9.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Haven** | 2.34B |
+| 1 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 2.02T |
+| 2 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 262B |
+| 3 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 72.6B |
+| 4 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 37.7B |
+| 5 | <img src="../assets/board-icons/app-a08bdfc7c297f65587fd.svg" width="24" height="24" align="absmiddle" alt=""> **Open WebUI**<br>Open WebUI is a self-hosted AI platform providing a chat interface for Large Language Models. | 35B |
+| 6 | <img src="../assets/board-icons/app-5efb5fcf527f719833ce.svg" width="24" height="24" align="absmiddle" alt=""> **Mira**<br>Mira is a Telegram-native AI assistant. | 32.6B |
+| 7 | <img src="../assets/board-icons/app-0ee810b220aa27d3229d.svg" width="24" height="24" align="absmiddle" alt=""> **DXAP - Agentic Trading Protocol** | 26B |
+| 8 | <img src="../assets/board-icons/app-6745be8b9c4f00156ae8.svg" width="24" height="24" align="absmiddle" alt=""> **Perisclaw** | 21.8B |
+| 9 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 20.5B |
+| 10 | <img src="../assets/board-icons/app-892fc9ff37cbb4887303.svg" width="24" height="24" align="absmiddle" alt=""> **Chatbox AI**<br>On-device AI copilot | 11.1B |
+| 11 | <img src="../assets/board-icons/app-09a3c135938d5fac1001.svg" width="24" height="24" align="absmiddle" alt=""> **ZenLLM** | 9.29B |
+| 12 | <img src="../assets/board-icons/app-9864649f22a6fd2c0fa9.svg" width="24" height="24" align="absmiddle" alt=""> **Letaido** | 7.26B |
+| 13 | <img src="../assets/board-icons/app-a32dfa48be1024462f10.svg" width="24" height="24" align="absmiddle" alt=""> **LibreChat**<br>Feature-rich, open-source ChatGPT clone | 7.08B |
+| 14 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 6.06B |
+| 15 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 5.72B |
+| 16 | <img src="../assets/board-icons/app-3be989b3fa1701b96b1e.svg" width="24" height="24" align="absmiddle" alt=""> **extra.email**<br>A delightful inbox designed around your life | 5.26B |
+| 17 | <img src="../assets/board-icons/app-23e627c95ebc4b663fee.svg" width="24" height="24" align="absmiddle" alt=""> **Ante** | 5.05B |
+| 18 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 4.8B |
+| 19 | <img src="../assets/board-icons/app-14c49a50c1c639110884.svg" width="24" height="24" align="absmiddle" alt=""> **Shogo** | 3.27B |
+| 20 | <img src="../assets/board-icons/app-f09178c365cadb8c3e84.svg" width="24" height="24" align="absmiddle" alt=""> **nanobot**<br>Ultra-lightweight personal AI agent | 3.04B |
 <!-- end board -->
 
 <a id="apps-day-productivity-trending"></a>
@@ -211,30 +211,30 @@
 <!-- board: Apps/day-entertainment-popular -->
 ### Most used · Entertainment
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=entertainment&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=entertainment&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 145B |
-| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 88.1B |
-| 3 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 34.8B |
-| 4 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 21B |
-| 5 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 15.3B |
-| 6 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 5.72B |
-| 7 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 5.57B |
-| 8 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 4.34B |
-| 9 | <img src="../assets/board-icons/app-8012be8d4ffa0db7800e.svg" width="24" height="24" align="absmiddle" alt=""> **Chub AI**<br>GenAI for everyone | 3.75B |
-| 10 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 3.62B |
-| 11 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 2.95B |
-| 12 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 2.81B |
-| 13 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 2.54B |
-| 14 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 2.12B |
+| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 142B |
+| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 72.6B |
+| 3 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 33.2B |
+| 4 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 20.5B |
+| 5 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 14.4B |
+| 6 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 6.06B |
+| 7 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 5.58B |
+| 8 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 4.8B |
+| 9 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 4.16B |
+| 10 | <img src="../assets/board-icons/app-8012be8d4ffa0db7800e.svg" width="24" height="24" align="absmiddle" alt=""> **Chub AI**<br>GenAI for everyone | 3.76B |
+| 11 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 3.59B |
+| 12 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 3.01B |
+| 13 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 2.28B |
+| 14 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 2.2B |
 | 15 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 2.07B |
-| 16 | <img src="../assets/board-icons/app-1aa73a847ebf81ad2743.svg" width="24" height="24" align="absmiddle" alt=""> **shapes.inc synthetic evaluation**<br>General purpose social agents | 1.83B |
-| 17 | <img src="../assets/board-icons/app-9bc90a1c436aca64e718.svg" width="24" height="24" align="absmiddle" alt=""> **Jabali AI** | 1.83B |
-| 18 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 1.78B |
-| 19 | <img src="../assets/board-icons/app-cadd77ed1002d4a84ae5.svg" width="24" height="24" align="absmiddle" alt=""> **Tavo** | 1.74B |
-| 20 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 1.73B |
+| 16 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 1.74B |
+| 17 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 1.64B |
+| 18 | <img src="../assets/board-icons/app-942bc48ccf052be57612.svg" width="24" height="24" align="absmiddle" alt=""> **Marinara Engine** | 1.64B |
+| 19 | <img src="../assets/board-icons/app-cadd77ed1002d4a84ae5.svg" width="24" height="24" align="absmiddle" alt=""> **Tavo** | 1.63B |
+| 20 | <img src="../assets/board-icons/app-b95bb8dd603dc79190dc.svg" width="24" height="24" align="absmiddle" alt=""> **shapes.inc scene decline check**<br>General purpose social agents | 1.62B |
 <!-- end board -->
 
 <a id="apps-day-entertainment-trending"></a>
@@ -242,20 +242,20 @@
 <!-- board: Apps/day-entertainment-trending -->
 ### Rising · Entertainment
 
-<sub>Data: 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=entertainment&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
+<sub>Data: 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=day&category=entertainment&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=day_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 145B |
-| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 88.1B |
-| 3 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 34.8B |
-| 4 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 15.3B |
-| 5 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 21B |
-| 6 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 4.34B |
-| 7 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 5.57B |
-| 8 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 2.07B |
-| 9 | <img src="../assets/board-icons/app-9bc90a1c436aca64e718.svg" width="24" height="24" align="absmiddle" alt=""> **Jabali AI** | 1.83B |
-| 10 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 5.72B |
+| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 142B |
+| 2 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 6.06B |
+| 3 | <img src="../assets/board-icons/app-69497a71f0377f536f93.svg" width="24" height="24" align="absmiddle" alt=""> **OhMyGame** | 1.12B |
+| 4 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 4.16B |
+| 5 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 20.5B |
+| 6 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 2.07B |
+| 7 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 2.28B |
+| 8 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 14.4B |
+| 9 | <img src="../assets/board-icons/app-942bc48ccf052be57612.svg" width="24" height="24" align="absmiddle" alt=""> **Marinara Engine** | 1.64B |
+| 10 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 3.01B |
 <!-- end board -->
 
 ## Weekly
@@ -265,30 +265,30 @@
 <!-- board: Apps/week-all-popular -->
 ### Most used
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=all&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=all&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 20.7T |
-| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 12.6T |
-| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.43T |
-| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 5.93T |
-| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.38T |
-| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.12T |
-| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.82T |
-| 8 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 2.76T |
-| 9 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.79T |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 21.1T |
+| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 12.7T |
+| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.82T |
+| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 5.99T |
+| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.56T |
+| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.38T |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.89T |
+| 8 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 2.83T |
+| 9 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.78T |
 | 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 1.17T |
-| 11 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 915B |
-| 12 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 899B |
-| 13 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 571B |
-| 14 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 545B |
-| 15 | <img src="../assets/board-icons/app-5659b5bb1a4ceecfe912.svg" width="24" height="24" align="absmiddle" alt=""> **Toloka MLHub Reasoning Test** | 467B |
-| 16 | <img src="../assets/board-icons/app-323dc0ce1338c5601873.svg" width="24" height="24" align="absmiddle" alt=""> **Freebuff**<br>Powerful coding models, funded by ads | 443B |
-| 17 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 441B |
-| 18 | <img src="../assets/board-icons/app-56f1ef95842b3262d9d2.svg" width="24" height="24" align="absmiddle" alt=""> **Descript**<br>AI Video &amp; Podcast Editor | 413B |
-| 19 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 403B |
-| 20 | <img src="../assets/board-icons/app-c8c79710b557c7f212be.svg" width="24" height="24" align="absmiddle" alt=""> **Orbio** | 350B |
+| 11 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 930B |
+| 12 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 883B |
+| 13 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 748B |
+| 14 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 634B |
+| 15 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 544B |
+| 16 | <img src="../assets/board-icons/app-5659b5bb1a4ceecfe912.svg" width="24" height="24" align="absmiddle" alt=""> **Toloka MLHub Reasoning Test** | 500B |
+| 17 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 439B |
+| 18 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 435B |
+| 19 | <img src="../assets/board-icons/app-323dc0ce1338c5601873.svg" width="24" height="24" align="absmiddle" alt=""> **Freebuff**<br>Powerful coding models, funded by ads | 417B |
+| 20 | <img src="../assets/board-icons/app-56f1ef95842b3262d9d2.svg" width="24" height="24" align="absmiddle" alt=""> **Descript**<br>AI Video &amp; Podcast Editor | 414B |
 <!-- end board -->
 
 <a id="apps-week-all-trending"></a>
@@ -296,20 +296,20 @@
 <!-- board: Apps/week-all-trending -->
 ### Rising
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=all&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=all&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 20.7T |
-| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.43T |
-| 3 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.38T |
-| 4 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.82T |
-| 5 | <img src="../assets/board-icons/app-5659b5bb1a4ceecfe912.svg" width="24" height="24" align="absmiddle" alt=""> **Toloka MLHub Reasoning Test** | 467B |
-| 6 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 2.76T |
-| 7 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.12T |
-| 8 | <img src="../assets/board-icons/app-8b7eaefc13212d992221.svg" width="24" height="24" align="absmiddle" alt=""> **Celestix** | 294B |
-| 9 | <img src="../assets/board-icons/app-37712862fa3e51186fc0.svg" width="24" height="24" align="absmiddle" alt=""> **Project Babel Zig Olympics VI** | 181B |
-| 10 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 328B |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 21.1T |
+| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.82T |
+| 3 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.56T |
+| 4 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.89T |
+| 5 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 748B |
+| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.38T |
+| 7 | <img src="../assets/board-icons/app-5659b5bb1a4ceecfe912.svg" width="24" height="24" align="absmiddle" alt=""> **Toloka MLHub Reasoning Test** | 500B |
+| 8 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 2.83T |
+| 9 | <img src="../assets/board-icons/app-9da5e63d77afac047e73.svg" width="24" height="24" align="absmiddle" alt=""> **Project Babel Pillar C Differential Forge** | 296B |
+| 10 | <img src="../assets/board-icons/app-c8c79710b557c7f212be.svg" width="24" height="24" align="absmiddle" alt=""> **Orbio** | 409B |
 <!-- end board -->
 
 <a id="apps-week-coding-popular"></a>
@@ -317,30 +317,30 @@
 <!-- board: Apps/week-coding-popular -->
 ### Most used · Coding
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=coding&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=coding&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 20.7T |
-| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 12.6T |
-| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.43T |
-| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 5.93T |
-| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.38T |
-| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.12T |
-| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.82T |
-| 8 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.79T |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 21.1T |
+| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 12.7T |
+| 3 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.82T |
+| 4 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 5.99T |
+| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.56T |
+| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.38T |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.89T |
+| 8 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.78T |
 | 9 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 1.17T |
-| 10 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 899B |
-| 11 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 441B |
-| 12 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 328B |
-| 13 | <img src="../assets/board-icons/app-d1188ad5e997f657d6b6.svg" width="24" height="24" align="absmiddle" alt=""> **Cursor** | 277B |
-| 14 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 232B |
-| 15 | <img src="../assets/board-icons/app-aca5c1a4ae07418965b5.svg" width="24" height="24" align="absmiddle" alt=""> **Aura**<br>AI for game developers. Aura builds, tests, and verifies. Trusted by thousands of game studios, from AAA to indie developers. | 227B |
-| 16 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 221B |
-| 17 | <img src="../assets/board-icons/app-b50f07ae1d6564dfb4e4.svg" width="24" height="24" align="absmiddle" alt=""> **Zed Editor**<br>AI code editor designed for high-performance collaboration | 205B |
+| 10 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 883B |
+| 11 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 748B |
+| 12 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 439B |
+| 13 | <img src="../assets/board-icons/app-d1188ad5e997f657d6b6.svg" width="24" height="24" align="absmiddle" alt=""> **Cursor** | 286B |
+| 14 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 232B |
+| 15 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 227B |
+| 16 | <img src="../assets/board-icons/app-b50f07ae1d6564dfb4e4.svg" width="24" height="24" align="absmiddle" alt=""> **Zed Editor**<br>AI code editor designed for high-performance collaboration | 210B |
+| 17 | <img src="../assets/board-icons/app-aca5c1a4ae07418965b5.svg" width="24" height="24" align="absmiddle" alt=""> **Aura**<br>AI for game developers. Aura builds, tests, and verifies. Trusted by thousands of game studios, from AAA to indie developers. | 187B |
 | 18 | <img src="../assets/board-icons/app-e2939478ac836ecd2af2.svg" width="24" height="24" align="absmiddle" alt=""> **GDevelop**<br>AI assisted game engine. | 160B |
-| 19 | <img src="../assets/board-icons/app-128d1c25c45328bb59ff.svg" width="24" height="24" align="absmiddle" alt=""> **Paperclip** | 132B |
-| 20 | <img src="../assets/board-icons/app-6bbefb5a9c3620729fae.svg" width="24" height="24" align="absmiddle" alt=""> **Alran Code** | 105B |
+| 19 | <img src="../assets/board-icons/app-128d1c25c45328bb59ff.svg" width="24" height="24" align="absmiddle" alt=""> **Paperclip** | 131B |
+| 20 | <img src="../assets/board-icons/app-6bbefb5a9c3620729fae.svg" width="24" height="24" align="absmiddle" alt=""> **Alran Code** | 107B |
 <!-- end board -->
 
 <a id="apps-week-coding-trending"></a>
@@ -348,20 +348,20 @@
 <!-- board: Apps/week-coding-trending -->
 ### Rising · Coding
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=coding&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=coding&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 20.7T |
-| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.43T |
-| 3 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.38T |
-| 4 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.82T |
-| 5 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.12T |
-| 6 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 328B |
-| 7 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 441B |
-| 8 | <img src="../assets/board-icons/app-6bbefb5a9c3620729fae.svg" width="24" height="24" align="absmiddle" alt=""> **Alran Code** | 105B |
-| 9 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 1.17T |
-| 10 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.79T |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 21.1T |
+| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 9.82T |
+| 3 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 4.56T |
+| 4 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 2.89T |
+| 5 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 748B |
+| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 3.38T |
+| 7 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 439B |
+| 8 | <img src="../assets/board-icons/app-6bbefb5a9c3620729fae.svg" width="24" height="24" align="absmiddle" alt=""> **Alran Code** | 107B |
+| 9 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.78T |
+| 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 1.17T |
 <!-- end board -->
 
 <a id="apps-week-creative-popular"></a>
@@ -414,30 +414,30 @@
 <!-- board: Apps/week-productivity-popular -->
 ### Most used · Productivity
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=productivity&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=productivity&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 12.6T |
-| 2 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.79T |
-| 3 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 545B |
-| 4 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 293B |
-| 5 | <img src="../assets/board-icons/app-a08bdfc7c297f65587fd.svg" width="24" height="24" align="absmiddle" alt=""> **Open WebUI**<br>Open WebUI is a self-hosted AI platform providing a chat interface for Large Language Models. | 213B |
-| 6 | <img src="../assets/board-icons/app-3fd33060c7597a0ea3eb.svg" width="24" height="24" align="absmiddle" alt=""> **Mira is the leading AI agent inside Telegram**<br>Mira is a Telegram-native AI assistant. | 194B |
-| 7 | <img src="../assets/board-icons/app-6745be8b9c4f00156ae8.svg" width="24" height="24" align="absmiddle" alt=""> **Perisclaw** | 142B |
-| 8 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 141B |
-| 9 | <img src="../assets/board-icons/app-892fc9ff37cbb4887303.svg" width="24" height="24" align="absmiddle" alt=""> **Chatbox AI**<br>On-device AI copilot | 99.1B |
-| 10 | <img src="../assets/board-icons/app-9864649f22a6fd2c0fa9.svg" width="24" height="24" align="absmiddle" alt=""> **Letaido** | 48.8B |
-| 11 | <img src="../assets/board-icons/app-a32dfa48be1024462f10.svg" width="24" height="24" align="absmiddle" alt=""> **LibreChat**<br>Feature-rich, open-source ChatGPT clone | 45.8B |
-| 12 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 37.7B |
-| 13 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 37.1B |
-| 14 | <img src="../assets/board-icons/app-14c49a50c1c639110884.svg" width="24" height="24" align="absmiddle" alt=""> **Shogo** | 36.2B |
-| 15 | <img src="../assets/board-icons/app-3be989b3fa1701b96b1e.svg" width="24" height="24" align="absmiddle" alt=""> **extra.email**<br>A delightful inbox designed around your life | 32.9B |
-| 16 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 30.7B |
-| 17 | <img src="../assets/board-icons/app-f09178c365cadb8c3e84.svg" width="24" height="24" align="absmiddle" alt=""> **nanobot**<br>Ultra-lightweight personal AI agent | 22.2B |
-| 18 | <img src="../assets/board-icons/app-b1478a26d1d5db93ada9.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Haven** | 17.4B |
-| 19 | <img src="../assets/board-icons/app-de67b23ab327fe81d109.svg" width="24" height="24" align="absmiddle" alt=""> **nod** | 17.2B |
-| 20 | <img src="../assets/board-icons/app-f5c019844519d9f1f779.svg" width="24" height="24" align="absmiddle" alt=""> **Dify.AI**<br>Effortlessly manage autonomous agents and workflows. | 16.1B |
+| 1 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 12.7T |
+| 2 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 1.78T |
+| 3 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 544B |
+| 4 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 278B |
+| 5 | <img src="../assets/board-icons/app-a08bdfc7c297f65587fd.svg" width="24" height="24" align="absmiddle" alt=""> **Open WebUI**<br>Open WebUI is a self-hosted AI platform providing a chat interface for Large Language Models. | 215B |
+| 6 | <img src="../assets/board-icons/app-5efb5fcf527f719833ce.svg" width="24" height="24" align="absmiddle" alt=""> **Mira**<br>Mira is a Telegram-native AI assistant. | 197B |
+| 7 | <img src="../assets/board-icons/app-6745be8b9c4f00156ae8.svg" width="24" height="24" align="absmiddle" alt=""> **Perisclaw** | 143B |
+| 8 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 138B |
+| 9 | <img src="../assets/board-icons/app-892fc9ff37cbb4887303.svg" width="24" height="24" align="absmiddle" alt=""> **Chatbox AI**<br>On-device AI copilot | 97.3B |
+| 10 | <img src="../assets/board-icons/app-9864649f22a6fd2c0fa9.svg" width="24" height="24" align="absmiddle" alt=""> **Letaido** | 46.9B |
+| 11 | <img src="../assets/board-icons/app-a32dfa48be1024462f10.svg" width="24" height="24" align="absmiddle" alt=""> **LibreChat**<br>Feature-rich, open-source ChatGPT clone | 40.1B |
+| 12 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 38B |
+| 13 | <img src="../assets/board-icons/app-14c49a50c1c639110884.svg" width="24" height="24" align="absmiddle" alt=""> **Shogo** | 36.5B |
+| 14 | <img src="../assets/board-icons/app-3be989b3fa1701b96b1e.svg" width="24" height="24" align="absmiddle" alt=""> **extra.email**<br>A delightful inbox designed around your life | 33.4B |
+| 15 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 33.3B |
+| 16 | <img src="../assets/board-icons/app-0ee810b220aa27d3229d.svg" width="24" height="24" align="absmiddle" alt=""> **DXAP - Agentic Trading Protocol** | 32.4B |
+| 17 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 25.4B |
+| 18 | <img src="../assets/board-icons/app-f09178c365cadb8c3e84.svg" width="24" height="24" align="absmiddle" alt=""> **nanobot**<br>Ultra-lightweight personal AI agent | 22.5B |
+| 19 | <img src="../assets/board-icons/app-23e627c95ebc4b663fee.svg" width="24" height="24" align="absmiddle" alt=""> **Ante** | 18.3B |
+| 20 | <img src="../assets/board-icons/app-b1478a26d1d5db93ada9.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Haven** | 17.2B |
 <!-- end board -->
 
 <a id="apps-week-productivity-trending"></a>
@@ -466,30 +466,30 @@
 <!-- board: Apps/week-entertainment-popular -->
 ### Most used · Entertainment
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=entertainment&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=entertainment&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 915B |
-| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 545B |
-| 3 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 233B |
-| 4 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 141B |
-| 5 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 98.5B |
-| 6 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 38B |
-| 7 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 37.1B |
-| 8 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 30.7B |
-| 9 | <img src="../assets/board-icons/app-8012be8d4ffa0db7800e.svg" width="24" height="24" align="absmiddle" alt=""> **Chub AI**<br>GenAI for everyone | 25.5B |
-| 10 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 24.3B |
-| 11 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 24B |
-| 12 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 21.2B |
-| 13 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 15.9B |
-| 14 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 14B |
-| 15 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 12.6B |
-| 16 | <img src="../assets/board-icons/app-9c0b226054072a4c6dcd.svg" width="24" height="24" align="absmiddle" alt=""> **Halluna** | 12.2B |
-| 17 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 12.1B |
-| 18 | <img src="../assets/board-icons/app-b95bb8dd603dc79190dc.svg" width="24" height="24" align="absmiddle" alt=""> **shapes.inc scene decline check**<br>General purpose social agents | 12B |
-| 19 | <img src="../assets/board-icons/app-cadd77ed1002d4a84ae5.svg" width="24" height="24" align="absmiddle" alt=""> **Tavo** | 11.7B |
-| 20 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 11.6B |
+| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 930B |
+| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 544B |
+| 3 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 232B |
+| 4 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 138B |
+| 5 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 98.1B |
+| 6 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 38.1B |
+| 7 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 33.3B |
+| 8 | <img src="../assets/board-icons/app-8012be8d4ffa0db7800e.svg" width="24" height="24" align="absmiddle" alt=""> **Chub AI**<br>GenAI for everyone | 25.5B |
+| 9 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 25.4B |
+| 10 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 25.2B |
+| 11 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 24.2B |
+| 12 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 20.8B |
+| 13 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 16.2B |
+| 14 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 14.1B |
+| 15 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 12.8B |
+| 16 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 12.3B |
+| 17 | <img src="../assets/board-icons/app-922958feed1cbbb421b1.svg" width="24" height="24" align="absmiddle" alt=""> **shapes.inc explicit memory authorization**<br>General purpose social agents | 11.9B |
+| 18 | <img src="../assets/board-icons/app-cadd77ed1002d4a84ae5.svg" width="24" height="24" align="absmiddle" alt=""> **Tavo** | 11.7B |
+| 19 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 11.6B |
+| 20 | <img src="../assets/board-icons/app-9c0b226054072a4c6dcd.svg" width="24" height="24" align="absmiddle" alt=""> **Halluna** | 11.3B |
 <!-- end board -->
 
 <a id="apps-week-entertainment-trending"></a>
@@ -497,19 +497,19 @@
 <!-- board: Apps/week-entertainment-trending -->
 ### Rising · Entertainment
 
-<sub>Data: 2026-12-07 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=entertainment&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
+<sub>Data: 2026-12-08 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=week&category=entertainment&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=week_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 915B |
-| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 545B |
-| 3 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 30.7B |
-| 4 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 233B |
-| 5 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 15.9B |
-| 6 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 12.1B |
-| 7 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 12.6B |
-| 8 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 98.5B |
-| 9 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 21.2B |
+| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 930B |
+| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 544B |
+| 3 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 33.3B |
+| 4 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 16.2B |
+| 5 | <img src="../assets/board-icons/app-04c13ca7baf2ce9a9fdd.svg" width="24" height="24" align="absmiddle" alt=""> **Rochat AI** | 12.8B |
+| 6 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 232B |
+| 7 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 12.3B |
+| 8 | <img src="../assets/board-icons/app-69497a71f0377f536f93.svg" width="24" height="24" align="absmiddle" alt=""> **OhMyGame** | 3.21B |
+| 9 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 38.1B |
 | 10 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 11.6B |
 <!-- end board -->
 
@@ -520,30 +520,30 @@
 <!-- board: Apps/month-all-popular -->
 ### Most used
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=all&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=all&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 59.9T |
-| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.4T |
-| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.8T |
-| 4 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 30.3T |
-| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14T |
-| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12T |
-| 7 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 10.7T |
-| 8 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 9.97T |
-| 9 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 7.36T |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 61.7T |
+| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.3T |
+| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.7T |
+| 4 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 31.5T |
+| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14.3T |
+| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12.5T |
+| 7 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 10.8T |
+| 8 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 10.2T |
+| 9 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 7.4T |
 | 10 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 6.83T |
-| 11 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.73T |
-| 12 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.64T |
-| 13 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 2.27T |
-| 14 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.19T |
-| 15 | <img src="../assets/board-icons/app-323dc0ce1338c5601873.svg" width="24" height="24" align="absmiddle" alt=""> **Freebuff**<br>Powerful coding models, funded by ads | 2.06T |
-| 16 | <img src="../assets/board-icons/app-56f1ef95842b3262d9d2.svg" width="24" height="24" align="absmiddle" alt=""> **Descript**<br>AI Video &amp; Podcast Editor | 1.7T |
-| 17 | <img src="../assets/board-icons/app-5a13a7bfc0722a5fe1c4.svg" width="24" height="24" align="absmiddle" alt=""> **Minds by Authentic Intelligence** | 1.5T |
-| 18 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 1.48T |
-| 19 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 1.44T |
-| 20 | <img src="../assets/board-icons/app-055d560cec334f126570.svg" width="24" height="24" align="absmiddle" alt=""> **HackerAI**<br>A penetration testing agent that helps you find, validate, and report vulnerabilities with AI. | 1.43T |
+| 11 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.78T |
+| 12 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.68T |
+| 13 | <img src="../assets/board-icons/app-3c9ed1f2ce629d1c5f3a.svg" width="24" height="24" align="absmiddle" alt=""> **HighLevel** | 2.35T |
+| 14 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.18T |
+| 15 | <img src="../assets/board-icons/app-323dc0ce1338c5601873.svg" width="24" height="24" align="absmiddle" alt=""> **Freebuff**<br>Powerful coding models, funded by ads | 2.02T |
+| 16 | <img src="../assets/board-icons/app-56f1ef95842b3262d9d2.svg" width="24" height="24" align="absmiddle" alt=""> **Descript**<br>AI Video &amp; Podcast Editor | 1.73T |
+| 17 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 1.49T |
+| 18 | <img src="../assets/board-icons/app-6bbcc38fcec603fb5895.svg" width="24" height="24" align="absmiddle" alt=""> **LangChain** | 1.46T |
+| 19 | <img src="../assets/board-icons/app-055d560cec334f126570.svg" width="24" height="24" align="absmiddle" alt=""> **HackerAI**<br>A penetration testing agent that helps you find, validate, and report vulnerabilities with AI. | 1.44T |
+| 20 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 1.38T |
 <!-- end board -->
 
 <a id="apps-month-all-trending"></a>
@@ -551,20 +551,20 @@
 <!-- board: Apps/month-all-trending -->
 ### Rising
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=all&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=all&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 59.9T |
-| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 30.3T |
-| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.8T |
-| 4 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12T |
-| 5 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 6.83T |
-| 6 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14T |
-| 7 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 10.7T |
-| 8 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.4T |
-| 9 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.73T |
-| 10 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.64T |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 61.7T |
+| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 31.5T |
+| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.7T |
+| 4 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12.5T |
+| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14.3T |
+| 6 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 6.83T |
+| 7 | <img src="../assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 10.8T |
+| 8 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.3T |
+| 9 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.78T |
+| 10 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.68T |
 <!-- end board -->
 
 <a id="apps-month-coding-popular"></a>
@@ -572,30 +572,30 @@
 <!-- board: Apps/month-coding-popular -->
 ### Most used · Coding
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=coding&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=coding&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 59.9T |
-| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.4T |
-| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.8T |
-| 4 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 30.3T |
-| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14T |
-| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12T |
-| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 9.97T |
-| 8 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 7.36T |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 61.7T |
+| 2 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.3T |
+| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.7T |
+| 4 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 31.5T |
+| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14.3T |
+| 6 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12.5T |
+| 7 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 10.2T |
+| 8 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 7.4T |
 | 9 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 6.83T |
-| 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.73T |
-| 11 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 1.36T |
-| 12 | <img src="../assets/board-icons/app-aca5c1a4ae07418965b5.svg" width="24" height="24" align="absmiddle" alt=""> **Aura**<br>AI for game developers. Aura builds, tests, and verifies. Trusted by thousands of game studios, from AAA to indie developers. | 1.31T |
-| 13 | <img src="../assets/board-icons/app-d1188ad5e997f657d6b6.svg" width="24" height="24" align="absmiddle" alt=""> **Cursor** | 1.2T |
-| 14 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 1.16T |
-| 15 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 1.12T |
-| 16 | <img src="../assets/board-icons/app-0efd6cf4a2146ae258db.svg" width="24" height="24" align="absmiddle" alt=""> **Cline**<br>Cline is an open-source AI coding agent that lives inside your IDE, autonomously exploring your codebase, editing files, running terminal… | 1.09T |
-| 17 | <img src="../assets/board-icons/app-b50f07ae1d6564dfb4e4.svg" width="24" height="24" align="absmiddle" alt=""> **Zed Editor**<br>AI code editor designed for high-performance collaboration | 894B |
-| 18 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 832B |
-| 19 | <img src="../assets/board-icons/app-e2939478ac836ecd2af2.svg" width="24" height="24" align="absmiddle" alt=""> **GDevelop**<br>AI assisted game engine. | 705B |
-| 20 | <img src="../assets/board-icons/app-128d1c25c45328bb59ff.svg" width="24" height="24" align="absmiddle" alt=""> **Paperclip** | 505B |
+| 10 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.78T |
+| 11 | <img src="../assets/board-icons/app-ee53ce61797b35b417d7.svg" width="24" height="24" align="absmiddle" alt=""> **ZCode**<br>ZCode combines the best AI agents with your existing tools so you can plan, code, review, and deploy without friction. | 1.38T |
+| 12 | <img src="../assets/board-icons/app-aca5c1a4ae07418965b5.svg" width="24" height="24" align="absmiddle" alt=""> **Aura**<br>AI for game developers. Aura builds, tests, and verifies. Trusted by thousands of game studios, from AAA to indie developers. | 1.3T |
+| 13 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 1.25T |
+| 14 | <img src="../assets/board-icons/app-d1188ad5e997f657d6b6.svg" width="24" height="24" align="absmiddle" alt=""> **Cursor** | 1.21T |
+| 15 | <img src="../assets/board-icons/app-4d13586dd17391de52ef.svg" width="24" height="24" align="absmiddle" alt=""> **CodeGPT** | 1.16T |
+| 16 | <img src="../assets/board-icons/app-eca1e6b634cc9ecd0c7a.svg" width="24" height="24" align="absmiddle" alt=""> **Lemonade**<br>The AI tool for Roblox games. | 1.1T |
+| 17 | <img src="../assets/board-icons/app-0efd6cf4a2146ae258db.svg" width="24" height="24" align="absmiddle" alt=""> **Cline**<br>Cline is an open-source AI coding agent that lives inside your IDE, autonomously exploring your codebase, editing files, running terminal… | 1.04T |
+| 18 | <img src="../assets/board-icons/app-b50f07ae1d6564dfb4e4.svg" width="24" height="24" align="absmiddle" alt=""> **Zed Editor**<br>AI code editor designed for high-performance collaboration | 903B |
+| 19 | <img src="../assets/board-icons/app-e2939478ac836ecd2af2.svg" width="24" height="24" align="absmiddle" alt=""> **GDevelop**<br>AI assisted game engine. | 707B |
+| 20 | <img src="../assets/board-icons/app-128d1c25c45328bb59ff.svg" width="24" height="24" align="absmiddle" alt=""> **Paperclip** | 516B |
 <!-- end board -->
 
 <a id="apps-month-coding-trending"></a>
@@ -603,20 +603,20 @@
 <!-- board: Apps/month-coding-trending -->
 ### Rising · Coding
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=coding&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=coding&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 59.9T |
-| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 30.3T |
-| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.8T |
-| 4 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12T |
-| 5 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 6.83T |
-| 6 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14T |
-| 7 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.4T |
-| 8 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.73T |
-| 9 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 9.97T |
-| 10 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 832B |
+| 1 | <img src="../assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 61.7T |
+| 2 | <img src="../assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 31.5T |
+| 3 | <img src="../assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 32.7T |
+| 4 | <img src="../assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 12.5T |
+| 5 | <img src="../assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 14.3T |
+| 6 | <img src="../assets/board-icons/app-3efe2671c48962632bbe.svg" width="24" height="24" align="absmiddle" alt=""> **Portkey AI**<br>Control panel for AI apps | 6.83T |
+| 7 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.3T |
+| 8 | <img src="../assets/board-icons/app-0a3265a8e53f7b9d2b30.svg" width="24" height="24" align="absmiddle" alt=""> **OpenHands**<br>AI coding agent that can run commands, browse the web, call APIs | 4.78T |
+| 9 | <img src="../assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 10.2T |
+| 10 | <img src="../assets/board-icons/app-ffade3d6e7c1fd290b7a.svg" width="24" height="24" align="absmiddle" alt=""> **goose** | 1.25T |
 <!-- end board -->
 
 <a id="apps-month-creative-popular"></a>
@@ -673,30 +673,30 @@
 <!-- board: Apps/month-productivity-popular -->
 ### Most used · Productivity
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=productivity&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=productivity&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.4T |
-| 2 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 7.36T |
-| 3 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.19T |
-| 4 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 1.48T |
-| 5 | <img src="../assets/board-icons/app-a08bdfc7c297f65587fd.svg" width="24" height="24" align="absmiddle" alt=""> **Open WebUI**<br>Open WebUI is a self-hosted AI platform providing a chat interface for Large Language Models. | 859B |
-| 6 | <img src="../assets/board-icons/app-3fd33060c7597a0ea3eb.svg" width="24" height="24" align="absmiddle" alt=""> **Mira is the leading AI agent inside Telegram**<br>Mira is a Telegram-native AI assistant. | 736B |
-| 7 | <img src="../assets/board-icons/app-892fc9ff37cbb4887303.svg" width="24" height="24" align="absmiddle" alt=""> **Chatbox AI**<br>On-device AI copilot | 605B |
-| 8 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 598B |
-| 9 | <img src="../assets/board-icons/app-6745be8b9c4f00156ae8.svg" width="24" height="24" align="absmiddle" alt=""> **Perisclaw** | 451B |
-| 10 | <img src="../assets/board-icons/app-7d8029e19eaf359bb068.svg" width="24" height="24" align="absmiddle" alt=""> **Proto Agent**<br>Proto is the personal agent for your business. | 318B |
-| 11 | <img src="../assets/board-icons/app-9c0b226054072a4c6dcd.svg" width="24" height="24" align="absmiddle" alt=""> **Halluna** | 192B |
-| 12 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 186B |
-| 13 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 181B |
-| 14 | <img src="../assets/board-icons/app-a32dfa48be1024462f10.svg" width="24" height="24" align="absmiddle" alt=""> **LibreChat**<br>Feature-rich, open-source ChatGPT clone | 177B |
-| 15 | <img src="../assets/board-icons/app-9864649f22a6fd2c0fa9.svg" width="24" height="24" align="absmiddle" alt=""> **Letaido** | 158B |
+| 1 | <img src="../assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 55.3T |
+| 2 | <img src="../assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 7.4T |
+| 3 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.18T |
+| 4 | <img src="../assets/board-icons/app-026e2ccffea6e8c8b16b.svg" width="24" height="24" align="absmiddle" alt=""> **Nous Research API**<br>Nous Research is an AI research team focused on advancing open-source AI. | 1.49T |
+| 5 | <img src="../assets/board-icons/app-a08bdfc7c297f65587fd.svg" width="24" height="24" align="absmiddle" alt=""> **Open WebUI**<br>Open WebUI is a self-hosted AI platform providing a chat interface for Large Language Models. | 875B |
+| 6 | <img src="../assets/board-icons/app-5efb5fcf527f719833ce.svg" width="24" height="24" align="absmiddle" alt=""> **Mira**<br>Mira is a Telegram-native AI assistant. | 745B |
+| 7 | <img src="../assets/board-icons/app-892fc9ff37cbb4887303.svg" width="24" height="24" align="absmiddle" alt=""> **Chatbox AI**<br>On-device AI copilot | 604B |
+| 8 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 604B |
+| 9 | <img src="../assets/board-icons/app-6745be8b9c4f00156ae8.svg" width="24" height="24" align="absmiddle" alt=""> **Perisclaw** | 463B |
+| 10 | <img src="../assets/board-icons/app-7d8029e19eaf359bb068.svg" width="24" height="24" align="absmiddle" alt=""> **Proto Agent**<br>Proto is the personal agent for your business. | 287B |
+| 11 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 191B |
+| 12 | <img src="../assets/board-icons/app-9c0b226054072a4c6dcd.svg" width="24" height="24" align="absmiddle" alt=""> **Halluna** | 185B |
+| 13 | <img src="../assets/board-icons/app-a32dfa48be1024462f10.svg" width="24" height="24" align="absmiddle" alt=""> **LibreChat**<br>Feature-rich, open-source ChatGPT clone | 182B |
+| 14 | <img src="../assets/board-icons/app-edde7dfe5d18bb8c562d.svg" width="24" height="24" align="absmiddle" alt=""> **Superbot**<br>Your own AI agent: automate anything on your computer | 177B |
+| 15 | <img src="../assets/board-icons/app-9864649f22a6fd2c0fa9.svg" width="24" height="24" align="absmiddle" alt=""> **Letaido** | 162B |
 | 16 | <img src="../assets/board-icons/app-3be989b3fa1701b96b1e.svg" width="24" height="24" align="absmiddle" alt=""> **extra.email**<br>A delightful inbox designed around your life | 152B |
-| 17 | <img src="../assets/board-icons/app-14c49a50c1c639110884.svg" width="24" height="24" align="absmiddle" alt=""> **Shogo** | 142B |
-| 18 | <img src="../assets/board-icons/app-f09178c365cadb8c3e84.svg" width="24" height="24" align="absmiddle" alt=""> **nanobot**<br>Ultra-lightweight personal AI agent | 110B |
-| 19 | <img src="../assets/board-icons/app-b1478a26d1d5db93ada9.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Haven** | 109B |
-| 20 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 96.5B |
+| 17 | <img src="../assets/board-icons/app-14c49a50c1c639110884.svg" width="24" height="24" align="absmiddle" alt=""> **Shogo** | 143B |
+| 18 | <img src="../assets/board-icons/app-b1478a26d1d5db93ada9.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Haven** | 108B |
+| 19 | <img src="../assets/board-icons/app-f09178c365cadb8c3e84.svg" width="24" height="24" align="absmiddle" alt=""> **nanobot**<br>Ultra-lightweight personal AI agent | 106B |
+| 20 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 100B |
 <!-- end board -->
 
 <a id="apps-month-productivity-trending"></a>
@@ -725,30 +725,30 @@
 <!-- board: Apps/month-entertainment-popular -->
 ### Most used · Entertainment
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=entertainment&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=entertainment&sort=popular&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.64T |
-| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.19T |
+| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.68T |
+| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.18T |
 | 3 | <img src="../assets/board-icons/app-f574b0d99bbdb8962411.svg" width="24" height="24" align="absmiddle" alt=""> **Janitor AI**<br>Janitor AI is a chatbot platform where users create and chat with custom AI characters for interactive roleplay, storytelling, and… | 986B |
-| 4 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 598B |
-| 5 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 416B |
-| 6 | <img src="../assets/board-icons/app-9c0b226054072a4c6dcd.svg" width="24" height="24" align="absmiddle" alt=""> **Halluna** | 192B |
-| 7 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 186B |
-| 8 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 157B |
-| 9 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 134B |
+| 4 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 604B |
+| 5 | <img src="../assets/board-icons/app-40f9711b077e79d9bfe5.svg" width="24" height="24" align="absmiddle" alt=""> **SillyTavern**<br>SillyTavern is the LLM frontend for power users, a chat interface that connects to any model and gives deep control through character… | 417B |
+| 6 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 191B |
+| 7 | <img src="../assets/board-icons/app-9c0b226054072a4c6dcd.svg" width="24" height="24" align="absmiddle" alt=""> **Halluna** | 185B |
+| 8 | <img src="../assets/board-icons/app-ff71ca52a454c7d9c837.svg" width="24" height="24" align="absmiddle" alt=""> **Sophia's LoreBary**<br>Organize and enhance your roleplay creations. | 158B |
+| 9 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 138B |
 | 10 | <img src="../assets/board-icons/app-8012be8d4ffa0db7800e.svg" width="24" height="24" align="absmiddle" alt=""> **Chub AI**<br>GenAI for everyone | 109B |
-| 11 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 106B |
-| 12 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 96.5B |
-| 13 | <img src="../assets/board-icons/app-9bc90a1c436aca64e718.svg" width="24" height="24" align="absmiddle" alt=""> **Jabali AI** | 93.5B |
-| 14 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 88.7B |
-| 15 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 83.8B |
-| 16 | <img src="../assets/board-icons/app-8cb4b52adfb5ff61b8ee.svg" width="24" height="24" align="absmiddle" alt=""> **shapes.inc Jev free will**<br>General purpose social agents | 52.3B |
-| 17 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 50.3B |
-| 18 | <img src="../assets/board-icons/app-cadd77ed1002d4a84ae5.svg" width="24" height="24" align="absmiddle" alt=""> **Tavo** | 46.4B |
-| 19 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 43.6B |
-| 20 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 42.4B |
+| 11 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 107B |
+| 12 | <img src="../assets/board-icons/app-4ab39a286ba2abb083f9.svg" width="24" height="24" align="absmiddle" alt=""> **OP.GG** | 100B |
+| 13 | <img src="../assets/board-icons/app-cfc61eb9d8829d9cc327.svg" width="24" height="24" align="absmiddle" alt=""> **HammerAI**<br>Chat with AI characters for free | 87.2B |
+| 14 | <img src="../assets/board-icons/app-9bc90a1c436aca64e718.svg" width="24" height="24" align="absmiddle" alt=""> **Jabali AI** | 87.1B |
+| 15 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 84.8B |
+| 16 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 51.4B |
+| 17 | <img src="../assets/board-icons/app-60e13c9e7addc86c2da4.svg" width="24" height="24" align="absmiddle" alt=""> **shapes.inc proactive check alert gate**<br>General purpose social agents | 51.2B |
+| 18 | <img src="../assets/board-icons/app-cadd77ed1002d4a84ae5.svg" width="24" height="24" align="absmiddle" alt=""> **Tavo** | 46.8B |
+| 19 | <img src="../assets/board-icons/app-16e5056f5126c3ae3095.svg" width="24" height="24" align="absmiddle" alt=""> **Infinite Worlds**<br>Build your own adventures, share them with friends | 44.1B |
+| 20 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 43.3B |
 <!-- end board -->
 
 <a id="apps-month-entertainment-trending"></a>
@@ -756,20 +756,20 @@
 <!-- board: Apps/month-entertainment-trending -->
 ### Rising · Entertainment
 
-<sub>Data: 2026-11-14 to 2026-12-13 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=entertainment&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
+<sub>Data: 2026-11-15 to 2026-12-14 · [Full ranking on AI Rank ↗](https://airanks.app/apps?period=month&category=entertainment&sort=trending&utm_source=github&utm_medium=referral&utm_campaign=airank&utm_content=month_apps)</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.64T |
-| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.19T |
-| 3 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 186B |
-| 4 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 134B |
-| 5 | <img src="../assets/board-icons/app-9bc90a1c436aca64e718.svg" width="24" height="24" align="absmiddle" alt=""> **Jabali AI** | 93.5B |
-| 6 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 598B |
-| 7 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 106B |
-| 8 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 50.3B |
-| 9 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 42.4B |
-| 10 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 83.8B |
+| 1 | <img src="../assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 3.68T |
+| 2 | <img src="../assets/board-icons/app-35e3361c64c8625f4859.svg" width="24" height="24" align="absmiddle" alt=""> **Hello Minds, powered by Ethoswarm** | 2.18T |
+| 3 | <img src="../assets/board-icons/app-5ae833553435bfb58619.svg" width="24" height="24" align="absmiddle" alt=""> **Mithril Agent** | 191B |
+| 4 | <img src="../assets/board-icons/app-797de277c0c741967179.svg" width="24" height="24" align="absmiddle" alt=""> **Jenova** | 138B |
+| 5 | <img src="../assets/board-icons/app-9bc90a1c436aca64e718.svg" width="24" height="24" align="absmiddle" alt=""> **Jabali AI** | 87.1B |
+| 6 | <img src="../assets/board-icons/app-0644ad3c3492fd996ee2.svg" width="24" height="24" align="absmiddle" alt=""> **Craft**<br>Build and play AI RPGs | 604B |
+| 7 | <img src="../assets/board-icons/app-9e8676488fd856718539.svg" width="24" height="24" align="absmiddle" alt=""> **ImaginaRPG** | 51.4B |
+| 8 | <img src="../assets/board-icons/app-4673246a36ecc0a393b0.svg" width="24" height="24" align="absmiddle" alt=""> **SkyrimNet** | 107B |
+| 9 | <img src="../assets/board-icons/app-1ba11a4dc0fe31fce54a.svg" width="24" height="24" align="absmiddle" alt=""> **Hallie** | 43.3B |
+| 10 | <img src="../assets/board-icons/app-744c2b4b650353464a43.svg" width="24" height="24" align="absmiddle" alt=""> **DreamRunner.ai** | 84.8B |
 <!-- end board -->
 
 ---
