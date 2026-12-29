@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="daily/2026/2026-12-27.md"><img alt="Latest daily edition 2026-12-27" src="https://img.shields.io/badge/Daily-2026--12--27-6366f1?style=for-the-badge"></a>
-  <a href="weekly/2026/2026-W51.md"><img alt="Latest weekly edition 2026-W51" src="https://img.shields.io/badge/Weekly-2026--W51-6366f1?style=for-the-badge"></a>
+  <a href="weekly/2026/2026-W52.md"><img alt="Latest weekly edition 2026-W52" src="https://img.shields.io/badge/Weekly-2026--W52-6366f1?style=for-the-badge"></a>
   <a href="monthly/2026/2026-11.md"><img alt="Latest monthly edition 2026-11" src="https://img.shields.io/badge/Monthly-2026--11-6366f1?style=for-the-badge"></a>
 </p>
 
@@ -52,23 +52,23 @@ Models with the most token usage on OpenRouter.
 <img src="assets/models.svg" alt="Top models by token usage" width="100%">
 
 <!-- board: Models/usage -->
-<sub>Most used · Data: 2026-12-27</sub>
+<sub>Most used · Data: 2026-12-28</sub>
 
 | # | Model | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash 1214 (TEE) | 17.1T |
-| 2 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash 1017 (TEE) | 3.22T |
-| 3 | <img src="assets/board-icons/model-fe104e086d7fd36a43a6.svg" width="24" height="24" align="absmiddle" alt=""> Hy4.1 flash (TEE) | 2.25T |
-| 4 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash (batch) | 1.05T |
-| 5 | <img src="assets/board-icons/model-9bc542aa3bda1ddee9f4.svg" width="24" height="24" align="absmiddle" alt=""> GPT-6 Luna (batch) | 1T |
-| 6 | <img src="assets/board-icons/model-87f27e56b3c4d3b491ed.svg" width="24" height="24" align="absmiddle" alt=""> Muse Ember 1.1 | 937B |
-| 7 | <img src="assets/board-icons/model-b7cf8de53805fd322044.svg" width="24" height="24" align="absmiddle" alt=""> Kimi K3.1 Pro (TEE) | 760B |
-| 8 | <img src="assets/board-icons/model-431537de37e547e15ce3.svg" width="24" height="24" align="absmiddle" alt=""> GLM 5.3 Flash (TEE) | 734B |
-| 9 | <img src="assets/board-icons/model-f442bd15c0c4576b6bec.svg" width="24" height="24" align="absmiddle" alt=""> Nemotron 3.5 Super VL (free) | 461B |
-| 10 | <img src="assets/board-icons/model-b7cf8de53805fd322044.svg" width="24" height="24" align="absmiddle" alt=""> Kimi K3.2 Flash | 425B |
+| 1 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash 1214 (TEE) | 20.4T |
+| 2 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash 1017 (TEE) | 3.79T |
+| 3 | <img src="assets/board-icons/model-fe104e086d7fd36a43a6.svg" width="24" height="24" align="absmiddle" alt=""> Hy4.1 flash (TEE) | 2.71T |
+| 4 | <img src="assets/board-icons/model-0adfa69d486ec7633868.svg" width="24" height="24" align="absmiddle" alt=""> DeepSeek V4.1 Flash (batch) | 1.25T |
+| 5 | <img src="assets/board-icons/model-431537de37e547e15ce3.svg" width="24" height="24" align="absmiddle" alt=""> GLM 5.3 Flash (TEE) | 975B |
+| 6 | <img src="assets/board-icons/model-b7cf8de53805fd322044.svg" width="24" height="24" align="absmiddle" alt=""> Kimi K3.1 Pro (TEE) | 851B |
+| 7 | <img src="assets/board-icons/model-9bc542aa3bda1ddee9f4.svg" width="24" height="24" align="absmiddle" alt=""> GPT-6 Luna (batch) | 816B |
+| 8 | <img src="assets/board-icons/model-87f27e56b3c4d3b491ed.svg" width="24" height="24" align="absmiddle" alt=""> Muse Ember 1.1 | 789B |
+| 9 | <img src="assets/board-icons/model-b7cf8de53805fd322044.svg" width="24" height="24" align="absmiddle" alt=""> Kimi K3.2 Flash | 653B |
+| 10 | <img src="assets/board-icons/model-f442bd15c0c4576b6bec.svg" width="24" height="24" align="absmiddle" alt=""> Nemotron 3.5 Super VL (free) | 488B |
 <!-- end board -->
 
-**[Read the full 2026-12-27 edition →](daily/2026/2026-12-27.md)** · [All models standings](rankings/models.md)
+[All models standings](rankings/models.md)
 
 ## Apps
 
@@ -77,28 +77,28 @@ Apps with the most token usage on OpenRouter.
 <img src="assets/apps.svg" alt="Top apps by token usage" width="100%">
 
 <!-- board: Apps/usage -->
-<sub>Most used · Data: 2026-12-26</sub>
+<sub>Most used · Data: 2026-12-27</sub>
 
 | # | App | Tokens |
 | ---: | :--- | ---: |
-| 1 | <img src="assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.76T |
-| 2 | <img src="assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.53T |
-| 3 | <img src="assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 1.52T |
-| 4 | <img src="assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 751B |
-| 5 | <img src="assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 621B |
-| 6 | <img src="assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 398B |
-| 7 | <img src="assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 336B |
-| 8 | <img src="assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 259B |
-| 9 | <img src="assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 239B |
-| 10 | <img src="assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 143B |
+| 1 | <img src="assets/board-icons/app-7e7d1586a8a9fdedeb79.svg" width="24" height="24" align="absmiddle" alt=""> **Hermes Agent**<br>Hermes Agent is an open-source, self-improving AI agent by Nous Research that runs persistently with memory across sessions, and builds… | 1.89T |
+| 2 | <img src="assets/board-icons/app-d3bfed0a59c7bc11666e.svg" width="24" height="24" align="absmiddle" alt=""> **Claude Code**<br>Claude Code is Anthropic's agentic coding tool that reads your entire codebase, plans and executes changes across files, runs tests, and… | 1.61T |
+| 3 | <img src="assets/board-icons/app-82c2c58bbbcecce772f9.svg" width="24" height="24" align="absmiddle" alt=""> **pi**<br>There are many coding agents, but this one is yours. | 1.52T |
+| 4 | <img src="assets/board-icons/app-9eb90a7738f57bb1b0d1.svg" width="24" height="24" align="absmiddle" alt=""> **Kilo Code**<br>Kilo Code is an open-source AI coding agent that works across VS Code, JetBrains, and CLI to help developers ship code faster with agentic… | 744B |
+| 5 | <img src="assets/board-icons/app-e7792e269a76b33b9cd6.svg" width="24" height="24" align="absmiddle" alt=""> **Codex**<br>A coding agent that helps you build and ship with AI | 573B |
+| 6 | <img src="assets/board-icons/app-a11aa5c925be033518e0.svg" width="24" height="24" align="absmiddle" alt=""> **Strix**<br>Open-source AI hackers that find and validate vulnerabilities in your code, APIs, and infrastructure, and open fix PRs. | 394B |
+| 7 | <img src="assets/board-icons/app-2401eb528800b09fefd4.svg" width="24" height="24" align="absmiddle" alt=""> **DeepSeek Harness** | 348B |
+| 8 | <img src="assets/board-icons/app-b6aa283ee497adeb6ebe.svg" width="24" height="24" align="absmiddle" alt=""> **omp** | 303B |
+| 9 | <img src="assets/board-icons/app-d19781e5436282d1f871.svg" width="24" height="24" align="absmiddle" alt=""> **OpenClaw**<br>OpenClaw is an open-source AI agent that connects to your messaging apps and takes real actions on your behalf, from running commands and… | 229B |
+| 10 | <img src="assets/board-icons/app-3b640784e6274e77330f.svg" width="24" height="24" align="absmiddle" alt=""> **ISEKAI ZERO**<br>AI adventures. Travel with your favorite characters | 155B |
 <!-- end board -->
 
-**[Read the full 2026-12-26 edition →](daily/2026/2026-12-26.md)** · [All apps standings](rankings/apps.md)
+**[Read the full 2026-12-27 edition →](daily/2026/2026-12-27.md)** · [All apps standings](rankings/apps.md)
 
 ## Editions
 
 - **Daily** · [Latest: 2026-12-27](daily/2026/2026-12-27.md) · [All daily editions](daily/README.md)
-- **Weekly** · [Latest: 2026-W51](weekly/2026/2026-W51.md) · [All weekly editions](weekly/README.md)
+- **Weekly** · [Latest: 2026-W52](weekly/2026/2026-W52.md) · [All weekly editions](weekly/README.md)
 - **Monthly** · [Latest: 2026-11](monthly/2026/2026-11.md) · [All monthly editions](monthly/README.md)
 - **Yearly** · [All yearly editions](yearly/README.md)
 
